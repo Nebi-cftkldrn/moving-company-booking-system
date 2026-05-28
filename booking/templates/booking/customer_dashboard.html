@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block title %}My Bookings{% endblock %}
+
+{% block content %}
+
+<h1 class="mb-4">My Bookings</h1>
+
+{% if messages %}
+    {% for message in messages %}
+        <div class="alert {% if message.tags == 'error' %}alert-danger{% else %}alert-{{ message.tags }}{% endif %} alert-dismissible fade show"
+             role="alert">
+            {{ message }}
+
+            <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="alert">
+            </button>
+        </div>
+    {% endfor %}
+{% endif %}
+
+{% if bookings %}
+    <div class="card shadow-sm">
+        <div class="card-body">
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Service</th>
+                            <th>Date</th>
+                            <th>Price</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for booking in bookings %}
+                            <tr>
+                                <td>#{{ booking.id }}</td>
+                                <td>{{ booking.service.name }}</td>
+                                <td>{{ booking.slot.date }}</td>
+                                <td>${{ booking.estimated_price }}</td>
+
+                                <td>
+                                    {% if booking.status == "CANCELLED" %}
+                                        <span class="badge bg-danger">Cancelled</span>
+                                    {% elif booking.status == "CONFIRMED" %}
+                                        <span class="badge bg-success">Confirmed</span>
+                                    {% elif booking.status == "PAID" %}
+                                        <span class="badge bg-primary">Paid</span>
+                                    {% elif booking.status == "COMPLETED" %}
+                                        <span class="badge bg-success">Completed</span>
+                                    {% else %}
+                                        <span class="badge bg-secondary">{{ booking.status }}</span>
+                                    {% endif %}
+                                </td>
+
+                                <td>
+                                    <div class="d-flex gap-2">
+                                        <a href="/booking/{{ booking.id }}/"
+                                           class="btn btn-outline-primary btn-sm">
+                                            Details
+                                        </a>
+
+                                        {% if booking.status != "CANCELLED" %}
+                                            <a href="/booking/cancel/{{ booking.id }}/"
+                                               class="btn btn-outline-danger btn-sm">
+                                                Cancel
+                                            </a>
+                                        {% else %}
+                                            <span class="text-muted small align-self-center">
+                                                No action
+                                            </span>
+                                        {% endif %}
+                                    </div>
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+{% else %}
+    <div class="alert alert-warning">
+        No bookings found.
+    </div>
+
+    <a href="/booking/create/" class="btn btn-primary">
+        Create Your First Booking
+    </a>
+{% endif %}
+
+{% endblock %}

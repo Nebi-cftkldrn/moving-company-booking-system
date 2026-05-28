@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+<div class="row align-items-center">
+    <div class="col-lg-6">
+        <h1 class="mb-3">Contact Us</h1>
+        <p class="lead">
+            Have questions about your move? Contact our Los Angeles moving team
+            or start your reservation online.
+        </p>
+
+        <div class="card shadow-sm mt-4">
+            <div class="card-body">
+                <p><strong>Email:</strong> contact@lamoving.com</p>
+                <p><strong>Phone:</strong> +1 555 123 4567</p>
+                <p><strong>Address:</strong> Los Angeles, CA</p>
+                <p><strong>Working Hours:</strong> Monday - Saturday, 08:00 - 18:00</p>
+
+                <a href="/booking/create/" class="btn btn-primary mt-3">
+                    Start Booking
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-6 mt-4 mt-lg-0">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h4>Why contact us?</h4>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">Get help choosing the right moving service</li>
+                    <li class="list-group-item">Ask about available moving dates</li>
+                    <li class="list-group-item">Confirm booking and payment details</li>
+                    <li class="list-group-item">Request support for fragile or large items</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

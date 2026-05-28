@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block title %}Services{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h1>Our Moving Services</h1>
+    <p class="lead">
+        Flexible moving solutions for homes, apartments, offices, and long-distance relocations.
+    </p>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h4>Local Moving</h4>
+                <p>
+                    Fast and secure city-wide moving service for apartments and homes in Los Angeles.
+                </p>
+                <span class="badge bg-primary">Most Popular</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h4>Long Distance Moving</h4>
+                <p>
+                    Reliable relocation support for longer moves with planned scheduling and tracking.
+                </p>
+                <span class="badge bg-secondary">Extended Service</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h4>Office Relocation</h4>
+                <p>
+                    Business moving service designed to reduce downtime and protect office equipment.
+                </p>
+                <span class="badge bg-success">Business</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h4>Packing Services</h4>
+                <p>
+                    Professional packing for fragile, valuable, and large household items.
+                </p>
+                <span class="badge bg-warning text-dark">Add-on</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="text-center mt-5">
+    <a href="/booking/create/" class="btn btn-primary btn-lg">
+        Book a Service
+    </a>
+</div>
+{% endblock %}

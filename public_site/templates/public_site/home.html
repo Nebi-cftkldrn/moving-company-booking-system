@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<section class="py-5 text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">
+            Professional Moving Services in Los Angeles
+        </h1>
+
+        <p class="lead mt-3">
+            Book your move online, check availability instantly, and receive
+            confirmation through our reservation system.
+        </p>
+
+        <div class="mt-4">
+            <a href="/booking/create/" class="btn btn-primary btn-lg me-2">
+                Book Your Move
+            </a>
+
+            <a href="/services/" class="btn btn-outline-dark btn-lg">
+                Explore Services
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="row text-center mb-5">
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h3 class="fw-bold">24/7</h3>
+                <p class="text-muted mb-0">Online reservation access</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h3 class="fw-bold">Real-Time</h3>
+                <p class="text-muted mb-0">Availability and conflict prevention</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h3 class="fw-bold">Instant</h3>
+                <p class="text-muted mb-0">Email and SMS confirmation</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="row g-4">
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h4>Smart Scheduling</h4>
+                <p>
+                    Choose from available moving slots and avoid overbooking
+                    through built-in conflict detection.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h4>Transparent Pricing</h4>
+                <p>
+                    Estimated prices are calculated dynamically based on distance,
+                    home size, floors, and selected service.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <h4>Customer Dashboard</h4>
+                <p>
+                    Customers can view booking history, check payment details,
+                    and cancel reservations when needed.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mt-5 p-5 bg-light rounded text-center">
+    <h2>Ready to schedule your move?</h2>
+    <p class="lead">
+        Create your reservation in minutes with our online booking system.
+    </p>
+
+    <a href="/booking/create/" class="btn btn-primary btn-lg">
+        Start Booking
+    </a>
+</section>
+
+{% endblock %}

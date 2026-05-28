@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+
+{% block title %}Booking Details{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card shadow-sm">
+            <div class="card-body p-4">
+
+                <h1 class="mb-4">Booking #{{ booking.id }}</h1>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <strong>Service</strong>
+                        <p>{{ booking.service.name }}</p>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <strong>Status</strong>
+                        <p>
+                            {% if booking.status == "CANCELLED" %}
+                                <span class="badge bg-danger">Cancelled</span>
+                            {% elif booking.status == "CONFIRMED" %}
+                                <span class="badge bg-success">Confirmed</span>
+                            {% elif booking.status == "PAID" %}
+                                <span class="badge bg-primary">Paid</span>
+                            {% elif booking.status == "COMPLETED" %}
+                                <span class="badge bg-success">Completed</span>
+                            {% else %}
+                                <span class="badge bg-secondary">{{ booking.status }}</span>
+                            {% endif %}
+                        </p>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <strong>Date</strong>
+                        <p>{{ booking.slot.date }}</p>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <strong>Time</strong>
+                        <p>{{ booking.slot.start_time }} - {{ booking.slot.end_time }}</p>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <strong>Distance</strong>
+                        <p>{{ booking.distance_km }} km</p>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <strong>Estimated Price</strong>
+                        <p>${{ booking.estimated_price }}</p>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <strong>Home Size</strong>
+                        <p>{{ booking.home_size }}</p>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <strong>Floor Count</strong>
+                        <p>{{ booking.floor_count }}</p>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <strong>Elevator</strong>
+                        <p>{% if booking.has_elevator %}Yes{% else %}No{% endif %}</p>
+                    </div>
+
+                    <div class="col-12 mb-3">
+                        <strong>Pickup Address</strong>
+                        <p>{{ booking.pickup_address }}</p>
+                    </div>
+
+                    <div class="col-12 mb-3">
+                        <strong>Dropoff Address</strong>
+                        <p>{{ booking.dropoff_address }}</p>
+                    </div>
+                </div>
+
+                <hr class="my-4">
+
+                <h4>Payment Information</h4>
+
+                {% if payment %}
+                    <div class="card bg-light border-0 mb-3">
+                        <div class="card-body">
+                            <p><strong>Status:</strong> {{ payment.status }}</p>
+                            <p><strong>Transaction ID:</strong> {{ payment.transaction_id }}</p>
+                            <p class="mb-0"><strong>Amount:</strong> ${{ payment.amount }}</p>
+                        </div>
+                    </div>
+                {% else %}
+                    <div class="alert alert-secondary">No payment information found.</div>
+                {% endif %}
+
+                <hr class="my-4">
+
+                <h4 class="mb-4">Notifications</h4>
+
+                {% for notification in notifications %}
+                    <div class="card shadow-sm border-0 mb-3">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <div>
+                                    {% if notification.channel == "EMAIL" %}
+                                        <span class="badge bg-primary">EMAIL</span>
+                                    {% elif notification.channel == "SMS" %}
+                                        <span class="badge bg-success">SMS</span>
+                                    {% else %}
+                                        <span class="badge bg-secondary">{{ notification.channel }}</span>
+                                    {% endif %}
+                                </div>
+
+                                {% if notification.is_sent %}
+                                    <span class="badge bg-success">Sent Successfully</span>
+                                {% else %}
+                                    <span class="badge bg-danger">Failed</span>
+                                {% endif %}
+                            </div>
+
+                            <p class="mb-2">{{ notification.message }}</p>
+
+                            <small class="text-muted">{{ notification.created_at }}</small>
+                        </div>
+                    </div>
+                {% empty %}
+                    <div class="alert alert-secondary">
+                        No notifications found.
+                    </div>
+                {% endfor %}
+
+                <a href="/booking/dashboard/" class="btn btn-secondary mt-3">
+                    Back to Dashboard
+                </a>
+
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

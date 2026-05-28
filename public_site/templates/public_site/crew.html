@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}Crew{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h1>Meet Our Moving Crew</h1>
+    <p class="lead">
+        Experienced, reliable, and professional movers serving Los Angeles.
+    </p>
+</div>
+
+<div class="row g-4">
+
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100 text-center">
+            <div class="card-body">
+                <h4>Michael Johnson</h4>
+                <p class="text-muted">Team Supervisor</p>
+                <p>
+                    10+ years of moving and logistics experience with residential
+                    and commercial projects.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100 text-center">
+            <div class="card-body">
+                <h4>David Smith</h4>
+                <p class="text-muted">Senior Mover</p>
+                <p>
+                    Specialized in fragile item transportation and secure packing.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100 text-center">
+            <div class="card-body">
+                <h4>James Wilson</h4>
+                <p class="text-muted">Operations Coordinator</p>
+                <p>
+                    Coordinates moving schedules and ensures timely service delivery.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="text-center mt-5">
+    <a href="/booking/create/" class="btn btn-primary btn-lg">
+        Book Your Move
+    </a>
+</div>
+{% endblock %}
