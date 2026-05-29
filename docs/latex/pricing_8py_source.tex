@@ -1,0 +1,46 @@
+\doxysection{pricing.\+py}
+\hypertarget{pricing_8py_source}{}\label{pricing_8py_source}\index{booking/services/pricing.py@{booking/services/pricing.py}}
+\doxymbox{\hyperlink{pricing_8py}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00001}\doxymbox{\hyperlink{namespacepricing}{00001}}\ \textcolor{keyword}{from}\ decimal\ \textcolor{keyword}{import}\ Decimal}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00004}\doxymbox{\hyperlink{namespacepricing_ae2ee45a89ed07b2e273be014c211ca43}{00004}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespacepricing_ae2ee45a89ed07b2e273be014c211ca43}{calculate\_booking\_price}}(service,\ distance\_km,\ home\_size,\ floor\_count,\ has\_elevator,\ slot):}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00005}00005\ \ \ \ \ \textcolor{stringliteral}{"{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00006}00006\ \textcolor{stringliteral}{\ \ \ \ Calculates\ estimated\ moving\ price\ based\ on\ business\ rules.}}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00007}00007\ \textcolor{stringliteral}{}}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00008}00008\ \textcolor{stringliteral}{\ \ \ \ Formula:}}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00009}00009\ \textcolor{stringliteral}{\ \ \ \ base\ service\ price}}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00010}00010\ \textcolor{stringliteral}{\ \ \ \ +\ distance\ fee}}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00011}00011\ \textcolor{stringliteral}{\ \ \ \ +\ home\ size\ multiplier}}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00012}00012\ \textcolor{stringliteral}{\ \ \ \ +\ floor\ fee}}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00013}00013\ \textcolor{stringliteral}{\ \ \ \ +\ weekend\ surcharge}}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00014}00014\ \textcolor{stringliteral}{\ \ \ \ "{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00015}00015\ }
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00016}00016\ \ \ \ \ base\_price\ =\ Decimal(service.base\_price)}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00017}00017\ \ \ \ \ distance\_fee\ =\ Decimal(distance\_km)\ *\ Decimal(\textcolor{stringliteral}{"{}2.50"{}})}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00019}00019\ \ \ \ \ home\_size\_multiplier\ =\ \{}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00020}00020\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Studio"{}}:\ Decimal(\textcolor{stringliteral}{"{}1.00"{}}),}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00021}00021\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}1\ Bedroom"{}}:\ Decimal(\textcolor{stringliteral}{"{}1.15"{}}),}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00022}00022\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}2\ Bedroom"{}}:\ Decimal(\textcolor{stringliteral}{"{}1.30"{}}),}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00023}00023\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}3\ Bedroom"{}}:\ Decimal(\textcolor{stringliteral}{"{}1.50"{}}),}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00024}00024\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}4+\ Bedroom"{}}:\ Decimal(\textcolor{stringliteral}{"{}1.80"{}}),}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00025}00025\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Office"{}}:\ Decimal(\textcolor{stringliteral}{"{}2.00"{}}),}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00026}00026\ \ \ \ \ \}.get(home\_size,\ Decimal(\textcolor{stringliteral}{"{}1.00"{}}))}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00027}00027\ }
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00028}00028\ \ \ \ \ floor\_fee\ =\ Decimal(\textcolor{stringliteral}{"{}0.00"{}})}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00029}00029\ \ \ \ \ \textcolor{keywordflow}{if}\ \textcolor{keywordflow}{not}\ has\_elevator:}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00030}00030\ \ \ \ \ \ \ \ \ floor\_fee\ =\ Decimal(floor\_count)\ *\ Decimal(\textcolor{stringliteral}{"{}25.00"{}})}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00031}00031\ }
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00032}00032\ \ \ \ \ subtotal\ =\ (base\_price\ +\ distance\_fee\ +\ floor\_fee)\ *\ home\_size\_multiplier}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00033}00033\ }
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00034}00034\ \ \ \ \ weekend\_surcharge\ =\ Decimal(\textcolor{stringliteral}{"{}0.00"{}})}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00035}00035\ \ \ \ \ \textcolor{keywordflow}{if}\ slot.date.weekday()\ \textcolor{keywordflow}{in}\ [5,\ 6]:}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00036}00036\ \ \ \ \ \ \ \ \ weekend\_surcharge\ =\ subtotal\ *\ Decimal(\textcolor{stringliteral}{"{}0.20"{}})}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00037}00037\ }
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00038}00038\ \ \ \ \ total\ =\ subtotal\ +\ weekend\_surcharge}
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00039}00039\ }
+\DoxyCodeLine{\Hypertarget{pricing_8py_source_l00040}00040\ \ \ \ \ \textcolor{keywordflow}{return}\ total.quantize(Decimal(\textcolor{stringliteral}{"{}0.01"{}}))}
+
+\end{DoxyCode}

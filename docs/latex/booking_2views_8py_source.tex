@@ -1,0 +1,153 @@
+\doxysection{views.\+py}
+\hypertarget{booking_2views_8py_source}{}\label{booking_2views_8py_source}\index{booking/views.py@{booking/views.py}}
+\doxymbox{\hyperlink{booking_2views_8py}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00001}\doxymbox{\hyperlink{namespacebooking_1_1views}{00001}}\ \textcolor{keyword}{import}\ csv}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00002}00002\ \textcolor{keyword}{from}\ django.http\ \textcolor{keyword}{import}\ HttpResponse}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00003}00003\ \textcolor{keyword}{from}\ django.contrib.auth.decorators\ \textcolor{keyword}{import}\ login\_required}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00004}00004\ \textcolor{keyword}{from}\ django.shortcuts\ \textcolor{keyword}{import}\ render,\ redirect}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00005}00005\ \textcolor{keyword}{from}\ django.contrib\ \textcolor{keyword}{import}\ messages}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00006}00006\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00007}00007\ \textcolor{keyword}{from}\ .forms\ \textcolor{keyword}{import}\ BookingForm}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00008}00008\ \textcolor{keyword}{from}\ .models\ \textcolor{keyword}{import}\ Payment}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00009}00009\ \textcolor{keyword}{from}\ .services.pricing\ \textcolor{keyword}{import}\ calculate\_booking\_price}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00010}00010\ \textcolor{keyword}{from}\ .services.availability\ \textcolor{keyword}{import}\ validate\_booking\_slot}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00011}00011\ \textcolor{keyword}{from}\ .services.notifications\ \textcolor{keyword}{import}\ send\_booking\_notifications}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00013}00013\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00014}00014\ \textcolor{preprocessor}{@login\_required}}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00015}\doxymbox{\hyperlink{namespacebooking_1_1views_a899d40e9c80d5be029e8c70e5b528775}{00015}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespacebooking_1_1views_a899d40e9c80d5be029e8c70e5b528775}{create\_booking}}(request):}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00016}00016\ \ \ \ \ \textcolor{keywordflow}{if}\ request.method\ ==\ \textcolor{stringliteral}{"{}POST"{}}:}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00017}00017\ \ \ \ \ \ \ \ \ form\ =\ \doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form}{BookingForm}}(request.POST)}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00019}00019\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ form.is\_valid():}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00020}00020\ \ \ \ \ \ \ \ \ \ \ \ \ booking\ =\ form.save(commit=\textcolor{keyword}{False})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00021}00021\ \ \ \ \ \ \ \ \ \ \ \ \ booking.customer\ =\ request.user}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00022}00022\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00023}00023\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}:}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00024}00024\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ validate\_booking\_slot(booking.slot)}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00025}00025\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00026}00026\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ estimated\_price\ =\ calculate\_booking\_price(}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00027}00027\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ service=booking.service,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00028}00028\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ distance\_km=booking.distance\_km,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00029}00029\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ home\_size=booking.home\_size,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00030}00030\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ floor\_count=booking.floor\_count,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00031}00031\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ has\_elevator=booking.has\_elevator,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00032}00032\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ slot=booking.slot,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00033}00033\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ )}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00034}00034\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00035}00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ booking.estimated\_price\ =\ estimated\_price}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ booking.status\ =\ booking.Status.CONFIRMED}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00037}00037\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ booking.save()}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00038}00038\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Payment.objects.create(}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00040}00040\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ booking=booking,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00041}00041\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ amount=estimated\_price,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ status=Payment.Status.SUCCESS,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00043}00043\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ transaction\_id=f\textcolor{stringliteral}{"{}TEST-\/\{booking.id\}"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00044}00044\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ )}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00045}00045\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00046}00046\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ send\_booking\_notifications(booking)}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00047}00047\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00048}00048\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ messages.success(request,\ \textcolor{stringliteral}{"{}Booking\ created\ successfully."{}})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00049}00049\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ redirect(\textcolor{stringliteral}{"{}/booking/dashboard/"{}})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00051}00051\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{except}\ ValueError\ \textcolor{keyword}{as}\ e:}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00052}00052\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ messages.error(request,\ str(e))}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00053}00053\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00054}00054\ \ \ \ \ \textcolor{keywordflow}{else}:}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00055}00055\ \ \ \ \ \ \ \ \ form\ =\ \doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form}{BookingForm}}()}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00056}00056\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00057}00057\ \ \ \ \ \textcolor{keywordflow}{return}\ render(request,\ \textcolor{stringliteral}{"{}booking/create\_booking.html"{}},\ \{\textcolor{stringliteral}{"{}form"{}}:\ form\})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00058}00058\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00059}00059\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00060}00060\ \textcolor{preprocessor}{@login\_required}}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00061}\doxymbox{\hyperlink{namespacebooking_1_1views_a8c85cc43e7f7aff012c729aa88c30fbc}{00061}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespacebooking_1_1views_a8c85cc43e7f7aff012c729aa88c30fbc}{customer\_dashboard}}(request):}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00062}00062\ \ \ \ \ bookings\ =\ request.user.bookings.all().order\_by(\textcolor{stringliteral}{"{}-\/created\_at"{}})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00063}00063\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00064}00064\ \ \ \ \ \textcolor{keywordflow}{return}\ render(}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00065}00065\ \ \ \ \ \ \ \ \ request,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00066}00066\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}booking/customer\_dashboard.html"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00067}00067\ \ \ \ \ \ \ \ \ \{\textcolor{stringliteral}{"{}bookings"{}}:\ bookings\}}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00068}00068\ \ \ \ \ )}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00069}00069\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00070}00070\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00071}00071\ \textcolor{preprocessor}{@login\_required}}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00072}\doxymbox{\hyperlink{namespacebooking_1_1views_a567aa6aa8c037ee8886a729a1f3ab3eb}{00072}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespacebooking_1_1views_a567aa6aa8c037ee8886a729a1f3ab3eb}{cancel\_booking}}(request,\ booking\_id):}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00073}00073\ \ \ \ \ booking\ =\ request.user.bookings.get(id=booking\_id)}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00074}00074\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00075}00075\ \ \ \ \ \textcolor{keywordflow}{if}\ booking.status\ \textcolor{keywordflow}{in}\ [}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00076}00076\ \ \ \ \ \ \ \ \ booking.Status.PENDING,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00077}00077\ \ \ \ \ \ \ \ \ booking.Status.CONFIRMED,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00078}00078\ \ \ \ \ \ \ \ \ booking.Status.PAID,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00079}00079\ \ \ \ \ ]:}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00080}00080\ \ \ \ \ \ \ \ \ booking.status\ =\ booking.Status.CANCELLED}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00081}00081\ \ \ \ \ \ \ \ \ booking.save()}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00082}00082\ \ \ \ \ \ \ \ \ messages.success(request,\ \textcolor{stringliteral}{"{}Booking\ cancelled\ successfully."{}})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00083}00083\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00084}00084\ \ \ \ \ \textcolor{keywordflow}{return}\ redirect(\textcolor{stringliteral}{"{}/booking/dashboard/"{}})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00085}00085\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00086}00086\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00087}00087\ \textcolor{preprocessor}{@login\_required}}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00088}\doxymbox{\hyperlink{namespacebooking_1_1views_a65d1249b9dd4866912d149ede75c90bd}{00088}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespacebooking_1_1views_a65d1249b9dd4866912d149ede75c90bd}{export\_bookings\_csv}}(request):}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00089}00089\ \ \ \ \ \textcolor{keywordflow}{if}\ \textcolor{keywordflow}{not}\ request.user.is\_staff:}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00090}00090\ \ \ \ \ \ \ \ \ messages.error(request,\ \textcolor{stringliteral}{"{}You\ are\ not\ authorized\ to\ export\ bookings."{}})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00091}00091\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ redirect(\textcolor{stringliteral}{"{}/booking/dashboard/"{}})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00092}00092\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00093}00093\ \ \ \ \ response\ =\ HttpResponse(content\_type=\textcolor{stringliteral}{"{}text/csv"{}})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00094}00094\ \ \ \ \ response[\textcolor{stringliteral}{"{}Content-\/Disposition"{}}]\ =\ \textcolor{stringliteral}{'attachment;\ filename="{}bookings\_export.csv"{}'}}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00095}00095\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00096}00096\ \ \ \ \ writer\ =\ csv.writer(response)}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00097}00097\ \ \ \ \ writer.writerow([}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00098}00098\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Booking\ ID"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00099}00099\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Customer"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00100}00100\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Service"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00101}00101\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Date"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00102}00102\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Start\ Time"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00103}00103\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Pickup\ Address"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00104}00104\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Dropoff\ Address"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00105}00105\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Distance\ KM"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00106}00106\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Estimated\ Price"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00107}00107\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Status"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00108}00108\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Created\ At"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00109}00109\ \ \ \ \ ])}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00110}00110\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00111}00111\ \ \ \ \ \textcolor{keyword}{from}\ .models\ \textcolor{keyword}{import}\ Booking}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00112}00112\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00113}00113\ \ \ \ \ bookings\ =\ Booking.objects.all().order\_by(\textcolor{stringliteral}{"{}-\/created\_at"{}})}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00114}00114\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00115}00115\ \ \ \ \ \textcolor{keywordflow}{for}\ booking\ \textcolor{keywordflow}{in}\ bookings:}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00116}00116\ \ \ \ \ \ \ \ \ writer.writerow([}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00117}00117\ \ \ \ \ \ \ \ \ \ \ \ \ booking.id,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00118}00118\ \ \ \ \ \ \ \ \ \ \ \ \ booking.customer.username,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00119}00119\ \ \ \ \ \ \ \ \ \ \ \ \ booking.service.name,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00120}00120\ \ \ \ \ \ \ \ \ \ \ \ \ booking.slot.date,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00121}00121\ \ \ \ \ \ \ \ \ \ \ \ \ booking.slot.start\_time,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00122}00122\ \ \ \ \ \ \ \ \ \ \ \ \ booking.pickup\_address,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00123}00123\ \ \ \ \ \ \ \ \ \ \ \ \ booking.dropoff\_address,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00124}00124\ \ \ \ \ \ \ \ \ \ \ \ \ booking.distance\_km,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00125}00125\ \ \ \ \ \ \ \ \ \ \ \ \ booking.estimated\_price,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00126}00126\ \ \ \ \ \ \ \ \ \ \ \ \ booking.status,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00127}00127\ \ \ \ \ \ \ \ \ \ \ \ \ booking.created\_at,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00128}00128\ \ \ \ \ \ \ \ \ ])}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00129}00129\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00130}00130\ \ \ \ \ \textcolor{keywordflow}{return}\ response}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00131}00131\ \textcolor{preprocessor}{@login\_required}}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00132}\doxymbox{\hyperlink{namespacebooking_1_1views_a59f92b88656e723a19353b19fe6f74de}{00132}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespacebooking_1_1views_a59f92b88656e723a19353b19fe6f74de}{booking\_detail}}(request,\ booking\_id):}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00133}00133\ \ \ \ \ booking\ =\ request.user.bookings.get(id=booking\_id)}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00134}00134\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00135}00135\ \ \ \ \ payment\ =\ Payment.objects.filter(booking=booking).first()}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00136}00136\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00137}00137\ \ \ \ \ notifications\ =\ booking.notifications.all()}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00138}00138\ }
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00139}00139\ \ \ \ \ \textcolor{keywordflow}{return}\ render(}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00140}00140\ \ \ \ \ \ \ \ \ request,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00141}00141\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}booking/booking\_detail.html"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00142}00142\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00143}00143\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}booking"{}}:\ booking,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00144}00144\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}payment"{}}:\ payment,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00145}00145\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}notifications"{}}:\ notifications,}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00146}00146\ \ \ \ \ \ \ \ \ \},}
+\DoxyCodeLine{\Hypertarget{booking_2views_8py_source_l00147}00147\ \ \ \ \ )}
+
+\end{DoxyCode}

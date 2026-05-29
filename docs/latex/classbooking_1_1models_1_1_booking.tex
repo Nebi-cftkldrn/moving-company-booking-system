@@ -1,0 +1,268 @@
+\doxysection{booking.\+models.\+Booking Class Reference}
+\hypertarget{classbooking_1_1models_1_1_booking}{}\label{classbooking_1_1models_1_1_booking}\index{booking.models.Booking@{booking.models.Booking}}
+
+
+Inheritance diagram for booking.\+models.\+Booking:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=195pt]{classbooking_1_1models_1_1_booking__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for booking.\+models.\+Booking:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=195pt]{classbooking_1_1models_1_1_booking__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_1_1_status}{Status}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_ace0c69f0e7f476651c9b8f7181caa5db}{\+\_\+\+\_\+str\+\_\+\+\_\+}} (self)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_aec01af8a3e5d4e8291e3bdff2c13aef0}{customer}}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_aa01a291068b258bb957e22cebfbca43c}{on\+\_\+delete}}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_aaf554ed7f18e791f92a6eac2a2624986}{related\+\_\+name}}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a5ad9b17ca78880954b4901c8f1b5f3d1}{service}} = models.\+Foreign\+Key(\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service}{Moving\+Service}}, \doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_aa01a291068b258bb957e22cebfbca43c}{on\+\_\+delete}}=models.\+PROTECT)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a9c03890a4009cc9b617a1422d2df71b0}{slot}} = models.\+Foreign\+Key(\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot}{Availability\+Slot}}, \doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_aa01a291068b258bb957e22cebfbca43c}{on\+\_\+delete}}=models.\+PROTECT)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a9460dc4e1ed1b11b7f38b3503f7dda4b}{pickup\+\_\+address}} = models.\+Text\+Field()
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a869779e864d72434cd8bb21b0e6ba554}{dropoff\+\_\+address}} = models.\+Text\+Field()
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a033d81f4ac405990d5014254c1af450d}{distance\+\_\+km}} = models.\+Decimal\+Field(max\+\_\+digits=6, decimal\+\_\+places=2)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a5c491252d8a246dc785bfdd49a84fcb9}{home\+\_\+size}} = models.\+Char\+Field(max\+\_\+length=50)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_ae62c6363d4f4bad3a5dd517d6db8be74}{floor\+\_\+count}} = models.\+Positive\+Integer\+Field(default=0)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a8bbb879df136a968d15513515bd054f8}{has\+\_\+elevator}} = models.\+Boolean\+Field(default=False)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a8c655cf8457719c925a139bb1203ca55}{estimated\+\_\+price}} = models.\+Decimal\+Field(max\+\_\+digits=10, decimal\+\_\+places=2)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a7f51132759517c33c6ac57c630eb9230}{status}}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a2dd2f6215a6e5a6e0bb2eba8b4067c9b}{notes}} = models.\+Text\+Field(blank=True)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_af70fa7eeab564b8d355abd06eb4fce30}{created\+\_\+at}} = models.\+Date\+Time\+Field(default=timezone.\+now)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a8f847055c7a1a2c88057f81d4c37da96}{updated\+\_\+at}} = models.\+Date\+Time\+Field(auto\+\_\+now=True)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00034}{34}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+
+
+\label{classbooking_1_1models_1_1_booking_doc-func-members}
+\Hypertarget{classbooking_1_1models_1_1_booking_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classbooking_1_1models_1_1_booking_ace0c69f0e7f476651c9b8f7181caa5db}\index{booking.models.Booking@{booking.models.Booking}!\_\_str\_\_@{\_\_str\_\_}}
+\index{\_\_str\_\_@{\_\_str\_\_}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{\_\_str\_\_()}{\_\_str\_\_()}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_ace0c69f0e7f476651c9b8f7181caa5db} 
+booking.\+models.\+Booking.\+\_\+\+\_\+str\+\_\+\+\_\+ (\begin{DoxyParamCaption}\item[{}]{self}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00073}{73}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+
+
+\label{classbooking_1_1models_1_1_booking_doc-variable-members}
+\Hypertarget{classbooking_1_1models_1_1_booking_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classbooking_1_1models_1_1_booking_af70fa7eeab564b8d355abd06eb4fce30}\index{booking.models.Booking@{booking.models.Booking}!created\_at@{created\_at}}
+\index{created\_at@{created\_at}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{created\_at}{created\_at}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_af70fa7eeab564b8d355abd06eb4fce30} 
+booking.\+models.\+Booking.\+created\+\_\+at = models.\+Date\+Time\+Field(default=timezone.\+now)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00070}{70}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_aec01af8a3e5d4e8291e3bdff2c13aef0}\index{booking.models.Booking@{booking.models.Booking}!customer@{customer}}
+\index{customer@{customer}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{customer}{customer}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_aec01af8a3e5d4e8291e3bdff2c13aef0} 
+booking.\+models.\+Booking.\+customer\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00042}{42}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a033d81f4ac405990d5014254c1af450d}\index{booking.models.Booking@{booking.models.Booking}!distance\_km@{distance\_km}}
+\index{distance\_km@{distance\_km}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{distance\_km}{distance\_km}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a033d81f4ac405990d5014254c1af450d} 
+booking.\+models.\+Booking.\+distance\+\_\+km = models.\+Decimal\+Field(max\+\_\+digits=6, decimal\+\_\+places=2)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00054}{54}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a869779e864d72434cd8bb21b0e6ba554}\index{booking.models.Booking@{booking.models.Booking}!dropoff\_address@{dropoff\_address}}
+\index{dropoff\_address@{dropoff\_address}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{dropoff\_address}{dropoff\_address}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a869779e864d72434cd8bb21b0e6ba554} 
+booking.\+models.\+Booking.\+dropoff\+\_\+address = models.\+Text\+Field()\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00052}{52}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a8c655cf8457719c925a139bb1203ca55}\index{booking.models.Booking@{booking.models.Booking}!estimated\_price@{estimated\_price}}
+\index{estimated\_price@{estimated\_price}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{estimated\_price}{estimated\_price}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a8c655cf8457719c925a139bb1203ca55} 
+booking.\+models.\+Booking.\+estimated\+\_\+price = models.\+Decimal\+Field(max\+\_\+digits=10, decimal\+\_\+places=2)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00060}{60}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_ae62c6363d4f4bad3a5dd517d6db8be74}\index{booking.models.Booking@{booking.models.Booking}!floor\_count@{floor\_count}}
+\index{floor\_count@{floor\_count}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{floor\_count}{floor\_count}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_ae62c6363d4f4bad3a5dd517d6db8be74} 
+booking.\+models.\+Booking.\+floor\+\_\+count = models.\+Positive\+Integer\+Field(default=0)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00057}{57}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a8bbb879df136a968d15513515bd054f8}\index{booking.models.Booking@{booking.models.Booking}!has\_elevator@{has\_elevator}}
+\index{has\_elevator@{has\_elevator}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{has\_elevator}{has\_elevator}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a8bbb879df136a968d15513515bd054f8} 
+booking.\+models.\+Booking.\+has\+\_\+elevator = models.\+Boolean\+Field(default=False)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00058}{58}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a5c491252d8a246dc785bfdd49a84fcb9}\index{booking.models.Booking@{booking.models.Booking}!home\_size@{home\_size}}
+\index{home\_size@{home\_size}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{home\_size}{home\_size}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a5c491252d8a246dc785bfdd49a84fcb9} 
+booking.\+models.\+Booking.\+home\+\_\+size = models.\+Char\+Field(max\+\_\+length=50)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00056}{56}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a2dd2f6215a6e5a6e0bb2eba8b4067c9b}\index{booking.models.Booking@{booking.models.Booking}!notes@{notes}}
+\index{notes@{notes}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{notes}{notes}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a2dd2f6215a6e5a6e0bb2eba8b4067c9b} 
+booking.\+models.\+Booking.\+notes = models.\+Text\+Field(blank=True)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00068}{68}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_aa01a291068b258bb957e22cebfbca43c}\index{booking.models.Booking@{booking.models.Booking}!on\_delete@{on\_delete}}
+\index{on\_delete@{on\_delete}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{on\_delete}{on\_delete}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_aa01a291068b258bb957e22cebfbca43c} 
+booking.\+models.\+Booking.\+on\+\_\+delete\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00044}{44}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a9460dc4e1ed1b11b7f38b3503f7dda4b}\index{booking.models.Booking@{booking.models.Booking}!pickup\_address@{pickup\_address}}
+\index{pickup\_address@{pickup\_address}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{pickup\_address}{pickup\_address}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a9460dc4e1ed1b11b7f38b3503f7dda4b} 
+booking.\+models.\+Booking.\+pickup\+\_\+address = models.\+Text\+Field()\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00051}{51}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_aaf554ed7f18e791f92a6eac2a2624986}\index{booking.models.Booking@{booking.models.Booking}!related\_name@{related\_name}}
+\index{related\_name@{related\_name}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{related\_name}{related\_name}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_aaf554ed7f18e791f92a6eac2a2624986} 
+booking.\+models.\+Booking.\+related\+\_\+name\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00045}{45}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a5ad9b17ca78880954b4901c8f1b5f3d1}\index{booking.models.Booking@{booking.models.Booking}!service@{service}}
+\index{service@{service}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{service}{service}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a5ad9b17ca78880954b4901c8f1b5f3d1} 
+booking.\+models.\+Booking.\+service = models.\+Foreign\+Key(\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service}{Moving\+Service}}, \doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_aa01a291068b258bb957e22cebfbca43c}{on\+\_\+delete}}=models.\+PROTECT)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00048}{48}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a9c03890a4009cc9b617a1422d2df71b0}\index{booking.models.Booking@{booking.models.Booking}!slot@{slot}}
+\index{slot@{slot}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{slot}{slot}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a9c03890a4009cc9b617a1422d2df71b0} 
+booking.\+models.\+Booking.\+slot = models.\+Foreign\+Key(\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot}{Availability\+Slot}}, \doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_aa01a291068b258bb957e22cebfbca43c}{on\+\_\+delete}}=models.\+PROTECT)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00049}{49}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a7f51132759517c33c6ac57c630eb9230}\index{booking.models.Booking@{booking.models.Booking}!status@{status}}
+\index{status@{status}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{status}{status}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a7f51132759517c33c6ac57c630eb9230} 
+booking.\+models.\+Booking.\+status\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \ models.CharField(}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ max\_length=20,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ choices=Status.choices,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ default=Status.PENDING}
+\DoxyCodeLine{\ \ \ \ )}
+
+\end{DoxyCode}
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00062}{62}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_booking_a8f847055c7a1a2c88057f81d4c37da96}\index{booking.models.Booking@{booking.models.Booking}!updated\_at@{updated\_at}}
+\index{updated\_at@{updated\_at}!booking.models.Booking@{booking.models.Booking}}
+\doxysubsubsection{\texorpdfstring{updated\_at}{updated\_at}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_booking_a8f847055c7a1a2c88057f81d4c37da96} 
+booking.\+models.\+Booking.\+updated\+\_\+at = models.\+Date\+Time\+Field(auto\+\_\+now=True)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00071}{71}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+booking/\+\doxymbox{\hyperlink{booking_2models_8py}{models.\+py}}\end{DoxyCompactItemize}

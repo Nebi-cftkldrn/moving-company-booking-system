@@ -1,0 +1,71 @@
+\doxysection{admin.\+py}
+\hypertarget{booking_2admin_8py_source}{}\label{booking_2admin_8py_source}\index{booking/admin.py@{booking/admin.py}}
+\doxymbox{\hyperlink{booking_2admin_8py}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00001}\doxymbox{\hyperlink{namespacebooking_1_1admin}{00001}}\ \textcolor{keyword}{import}\ csv}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00002}00002\ \textcolor{keyword}{from}\ django.contrib\ \textcolor{keyword}{import}\ admin}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00003}00003\ \textcolor{keyword}{from}\ django.http\ \textcolor{keyword}{import}\ HttpResponse}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00004}00004\ }
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00005}00005\ \textcolor{keyword}{from}\ .models\ \textcolor{keyword}{import}\ MovingService,\ AvailabilitySlot,\ Booking,\ Payment,\ NotificationLog}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00006}00006\ }
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00008}00008\ \textcolor{preprocessor}{@admin.action(description="{}Export\ selected\ bookings\ to\ CSV"{})}}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00009}\doxymbox{\hyperlink{namespacebooking_1_1admin_afee2cc27190e84644215ecc3ab842558}{00009}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespacebooking_1_1admin_afee2cc27190e84644215ecc3ab842558}{export\_selected\_bookings\_csv}}(modeladmin,\ request,\ queryset):}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00010}00010\ \ \ \ \ response\ =\ HttpResponse(content\_type=\textcolor{stringliteral}{"{}text/csv"{}})}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00011}00011\ \ \ \ \ response[\textcolor{stringliteral}{"{}Content-\/Disposition"{}}]\ =\ \textcolor{stringliteral}{'attachment;\ filename="{}selected\_bookings\_export.csv"{}'}}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00013}00013\ \ \ \ \ writer\ =\ csv.writer(response)}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00014}00014\ \ \ \ \ writer.writerow([}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00015}00015\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Booking\ ID"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00016}00016\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Customer"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00017}00017\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Service"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00018}00018\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Date"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00019}00019\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Start\ Time"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00020}00020\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Pickup\ Address"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00021}00021\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Dropoff\ Address"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00022}00022\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Distance\ KM"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00023}00023\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Estimated\ Price"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00024}00024\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Status"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00025}00025\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Created\ At"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00026}00026\ \ \ \ \ ])}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00027}00027\ }
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00028}00028\ \ \ \ \ \textcolor{keywordflow}{for}\ booking\ \textcolor{keywordflow}{in}\ queryset:}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00029}00029\ \ \ \ \ \ \ \ \ writer.writerow([}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00030}00030\ \ \ \ \ \ \ \ \ \ \ \ \ booking.id,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00031}00031\ \ \ \ \ \ \ \ \ \ \ \ \ booking.customer.username,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00032}00032\ \ \ \ \ \ \ \ \ \ \ \ \ booking.service.name,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00033}00033\ \ \ \ \ \ \ \ \ \ \ \ \ booking.slot.date,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00034}00034\ \ \ \ \ \ \ \ \ \ \ \ \ booking.slot.start\_time,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00035}00035\ \ \ \ \ \ \ \ \ \ \ \ \ booking.pickup\_address,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ booking.dropoff\_address,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00037}00037\ \ \ \ \ \ \ \ \ \ \ \ \ booking.distance\_km,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00038}00038\ \ \ \ \ \ \ \ \ \ \ \ \ booking.estimated\_price,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ booking.status,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00040}00040\ \ \ \ \ \ \ \ \ \ \ \ \ booking.created\_at,}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00041}00041\ \ \ \ \ \ \ \ \ ])}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00042}00042\ }
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00043}00043\ \ \ \ \ \textcolor{keywordflow}{return}\ response}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00044}00044\ }
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00045}00045\ }
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00046}00046\ \textcolor{preprocessor}{@admin.register(Booking)}}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00047}\doxymbox{\hyperlink{classbooking_1_1admin_1_1_booking_admin}{00047}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1admin_1_1_booking_admin}{BookingAdmin}}(admin.ModelAdmin):}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00048}\doxymbox{\hyperlink{classbooking_1_1admin_1_1_booking_admin_ac01ee0f2781760173e5c8f0ae54ed82a}{00048}}\ \ \ \ \ list\_display\ =\ [}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00049}00049\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}id"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00050}00050\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}customer"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00051}00051\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}service"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00052}00052\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}slot"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00053}00053\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}estimated\_price"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00054}00054\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}status"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00055}00055\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}created\_at"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00056}00056\ \ \ \ \ ]}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00057}\doxymbox{\hyperlink{classbooking_1_1admin_1_1_booking_admin_af93ae1b2aeb8f8b696550ca5b1313b41}{00057}}\ \ \ \ \ list\_filter\ =\ [\textcolor{stringliteral}{"{}status"{}},\ \textcolor{stringliteral}{"{}service"{}},\ \textcolor{stringliteral}{"{}slot"{}}]}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00058}\doxymbox{\hyperlink{classbooking_1_1admin_1_1_booking_admin_a5df334c79bc91c6e6b5532c81d8b3467}{00058}}\ \ \ \ \ search\_fields\ =\ [\textcolor{stringliteral}{"{}customer\_\_username"{}},\ \textcolor{stringliteral}{"{}pickup\_address"{}},\ \textcolor{stringliteral}{"{}dropoff\_address"{}}]}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00059}\doxymbox{\hyperlink{classbooking_1_1admin_1_1_booking_admin_aa5cc2888ca98d6e4e072da1e338f4c59}{00059}}\ \ \ \ \ actions\ =\ [export\_selected\_bookings\_csv]}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00062}00062\ admin.site.register(MovingService)}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00063}00063\ admin.site.register(AvailabilitySlot)}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00064}00064\ admin.site.register(Payment)}
+\DoxyCodeLine{\Hypertarget{booking_2admin_8py_source_l00065}00065\ admin.site.register(NotificationLog)}
+
+\end{DoxyCode}

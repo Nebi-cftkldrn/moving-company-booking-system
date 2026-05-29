@@ -1,0 +1,43 @@
+\doxysection{availability.\+py}
+\hypertarget{availability_8py_source}{}\label{availability_8py_source}\index{booking/services/availability.py@{booking/services/availability.py}}
+\doxymbox{\hyperlink{availability_8py}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00001}\doxymbox{\hyperlink{namespaceavailability}{00001}}\ \textcolor{keyword}{from}\ \doxymbox{\hyperlink{namespacebooking_1_1models}{booking.models}}\ \textcolor{keyword}{import}\ Booking}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00004}\doxymbox{\hyperlink{namespaceavailability_aabce4df9c2d227883a783263657d098f}{00004}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespaceavailability_aabce4df9c2d227883a783263657d098f}{get\_confirmed\_booking\_count}}(slot):}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00005}00005\ \ \ \ \ \textcolor{stringliteral}{"{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00006}00006\ \textcolor{stringliteral}{\ \ \ \ Counts\ active\ bookings\ for\ a\ selected\ slot.}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00007}00007\ \textcolor{stringliteral}{\ \ \ \ Cancelled\ bookings\ are\ ignored.}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00008}00008\ \textcolor{stringliteral}{\ \ \ \ "{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00009}00009\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00010}00010\ \ \ \ \ \textcolor{keywordflow}{return}\ Booking.objects.filter(}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00011}00011\ \ \ \ \ \ \ \ \ slot=slot}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00012}00012\ \ \ \ \ ).exclude(}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00013}00013\ \ \ \ \ \ \ \ \ status=Booking.Status.CANCELLED}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00014}00014\ \ \ \ \ ).count()}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00015}00015\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00017}\doxymbox{\hyperlink{namespaceavailability_ab76592c7dafef13aa326a338e775f19d}{00017}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespaceavailability_ab76592c7dafef13aa326a338e775f19d}{is\_slot\_available}}(slot):}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00018}00018\ \ \ \ \ \textcolor{stringliteral}{"{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00019}00019\ \textcolor{stringliteral}{\ \ \ \ Checks\ whether\ a\ slot\ still\ has\ available\ capacity.}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00020}00020\ \textcolor{stringliteral}{\ \ \ \ "{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00021}00021\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00022}00022\ \ \ \ \ \textcolor{keywordflow}{if}\ \textcolor{keywordflow}{not}\ slot.is\_active:}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00023}00023\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{False}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00024}00024\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00025}00025\ \ \ \ \ current\_count\ =\ \doxymbox{\hyperlink{namespaceavailability_aabce4df9c2d227883a783263657d098f}{get\_confirmed\_booking\_count}}(slot)}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00026}00026\ \ \ \ \ \textcolor{keywordflow}{return}\ current\_count\ <\ slot.max\_capacity}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00027}00027\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00028}00028\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00029}\doxymbox{\hyperlink{namespaceavailability_aa92e71832a38ba44285a62df417e5c63}{00029}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespaceavailability_aa92e71832a38ba44285a62df417e5c63}{validate\_booking\_slot}}(slot):}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00030}00030\ \ \ \ \ \textcolor{stringliteral}{"{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00031}00031\ \textcolor{stringliteral}{\ \ \ \ Raises\ an\ error\ if\ the\ selected\ slot\ is\ not\ available.}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00032}00032\ \textcolor{stringliteral}{\ \ \ \ "{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00033}00033\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00034}00034\ \ \ \ \ \textcolor{keywordflow}{if}\ \textcolor{keywordflow}{not}\ \doxymbox{\hyperlink{namespaceavailability_ab76592c7dafef13aa326a338e775f19d}{is\_slot\_available}}(slot):}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00035}00035\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{raise}\ ValueError(\textcolor{stringliteral}{"{}Selected\ slot\ is\ no\ longer\ available."{}})}
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00036}00036\ }
+\DoxyCodeLine{\Hypertarget{availability_8py_source_l00037}00037\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{True}}
+
+\end{DoxyCode}

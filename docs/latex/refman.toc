@@ -1,0 +1,425 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\contentsline {chapter}{\numberline {1}Directory Hierarchy}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Directories}{1}{section.1.1}%
+\contentsline {chapter}{\numberline {2}Namespace Index}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Namespace List}{3}{section.2.1}%
+\contentsline {chapter}{\numberline {3}Hierarchical Index}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Class Hierarchy}{5}{section.3.1}%
+\contentsline {chapter}{\numberline {4}Class Index}{7}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Class List}{7}{section.4.1}%
+\contentsline {chapter}{\numberline {5}File Index}{9}{chapter.5}%
+\contentsline {section}{\numberline {5.1}File List}{9}{section.5.1}%
+\contentsline {chapter}{\numberline {6}Directory Documentation}{11}{chapter.6}%
+\contentsline {section}{\numberline {6.1}accounts Directory Reference}{11}{section.6.1}%
+\contentsline {section}{\numberline {6.2}booking Directory Reference}{11}{section.6.2}%
+\contentsline {section}{\numberline {6.3}core Directory Reference}{12}{section.6.3}%
+\contentsline {section}{\numberline {6.4}dashboard Directory Reference}{12}{section.6.4}%
+\contentsline {section}{\numberline {6.5}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations Directory Reference}{12}{section.6.5}%
+\contentsline {section}{\numberline {6.6}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations Directory Reference}{13}{section.6.6}%
+\contentsline {section}{\numberline {6.7}core/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations Directory Reference}{13}{section.6.7}%
+\contentsline {section}{\numberline {6.8}dashboard/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations Directory Reference}{14}{section.6.8}%
+\contentsline {section}{\numberline {6.9}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations Directory Reference}{14}{section.6.9}%
+\contentsline {section}{\numberline {6.10}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company Directory Reference}{14}{section.6.10}%
+\contentsline {section}{\numberline {6.11}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site Directory Reference}{15}{section.6.11}%
+\contentsline {section}{\numberline {6.12}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}services Directory Reference}{15}{section.6.12}%
+\contentsline {chapter}{\numberline {7}Namespace Documentation}{17}{chapter.7}%
+\contentsline {section}{\numberline {7.1}accounts Namespace Reference}{17}{section.7.1}%
+\contentsline {section}{\numberline {7.2}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin Namespace Reference}{17}{section.7.2}%
+\contentsline {section}{\numberline {7.3}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps Namespace Reference}{17}{section.7.3}%
+\contentsline {section}{\numberline {7.4}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}forms Namespace Reference}{17}{section.7.4}%
+\contentsline {section}{\numberline {7.5}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations Namespace Reference}{17}{section.7.5}%
+\contentsline {section}{\numberline {7.6}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations.0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial Namespace Reference}{18}{section.7.6}%
+\contentsline {section}{\numberline {7.7}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models Namespace Reference}{18}{section.7.7}%
+\contentsline {section}{\numberline {7.8}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}tests Namespace Reference}{18}{section.7.8}%
+\contentsline {section}{\numberline {7.9}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}urls Namespace Reference}{18}{section.7.9}%
+\contentsline {subsection}{\numberline {7.9.1}Variable Documentation}{18}{subsection.7.9.1}%
+\contentsline {subsubsection}{\numberline {7.9.1.1}urlpatterns}{18}{subsubsection.7.9.1.1}%
+\contentsline {section}{\numberline {7.10}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}views Namespace Reference}{18}{section.7.10}%
+\contentsline {subsection}{\numberline {7.10.1}Function Documentation}{19}{subsection.7.10.1}%
+\contentsline {subsubsection}{\numberline {7.10.1.1}register()}{19}{subsubsection.7.10.1.1}%
+\contentsline {section}{\numberline {7.11}availability Namespace Reference}{19}{section.7.11}%
+\contentsline {subsection}{\numberline {7.11.1}Function Documentation}{19}{subsection.7.11.1}%
+\contentsline {subsubsection}{\numberline {7.11.1.1}get\_confirmed\_booking\_count()}{19}{subsubsection.7.11.1.1}%
+\contentsline {subsubsection}{\numberline {7.11.1.2}is\_slot\_available()}{20}{subsubsection.7.11.1.2}%
+\contentsline {subsubsection}{\numberline {7.11.1.3}validate\_booking\_slot()}{20}{subsubsection.7.11.1.3}%
+\contentsline {section}{\numberline {7.12}booking Namespace Reference}{21}{section.7.12}%
+\contentsline {section}{\numberline {7.13}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin Namespace Reference}{21}{section.7.13}%
+\contentsline {subsection}{\numberline {7.13.1}Function Documentation}{21}{subsection.7.13.1}%
+\contentsline {subsubsection}{\numberline {7.13.1.1}export\_selected\_bookings\_csv()}{21}{subsubsection.7.13.1.1}%
+\contentsline {section}{\numberline {7.14}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps Namespace Reference}{21}{section.7.14}%
+\contentsline {section}{\numberline {7.15}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}forms Namespace Reference}{21}{section.7.15}%
+\contentsline {section}{\numberline {7.16}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations Namespace Reference}{22}{section.7.16}%
+\contentsline {section}{\numberline {7.17}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations.0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial Namespace Reference}{22}{section.7.17}%
+\contentsline {section}{\numberline {7.18}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models Namespace Reference}{22}{section.7.18}%
+\contentsline {section}{\numberline {7.19}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}tests Namespace Reference}{22}{section.7.19}%
+\contentsline {section}{\numberline {7.20}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}urls Namespace Reference}{22}{section.7.20}%
+\contentsline {subsection}{\numberline {7.20.1}Variable Documentation}{22}{subsection.7.20.1}%
+\contentsline {subsubsection}{\numberline {7.20.1.1}urlpatterns}{22}{subsubsection.7.20.1.1}%
+\contentsline {section}{\numberline {7.21}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}views Namespace Reference}{23}{section.7.21}%
+\contentsline {subsection}{\numberline {7.21.1}Function Documentation}{23}{subsection.7.21.1}%
+\contentsline {subsubsection}{\numberline {7.21.1.1}booking\_detail()}{23}{subsubsection.7.21.1.1}%
+\contentsline {subsubsection}{\numberline {7.21.1.2}cancel\_booking()}{23}{subsubsection.7.21.1.2}%
+\contentsline {subsubsection}{\numberline {7.21.1.3}create\_booking()}{23}{subsubsection.7.21.1.3}%
+\contentsline {subsubsection}{\numberline {7.21.1.4}customer\_dashboard()}{23}{subsubsection.7.21.1.4}%
+\contentsline {subsubsection}{\numberline {7.21.1.5}export\_bookings\_csv()}{23}{subsubsection.7.21.1.5}%
+\contentsline {section}{\numberline {7.22}core Namespace Reference}{24}{section.7.22}%
+\contentsline {section}{\numberline {7.23}core.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin Namespace Reference}{24}{section.7.23}%
+\contentsline {section}{\numberline {7.24}core.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps Namespace Reference}{24}{section.7.24}%
+\contentsline {section}{\numberline {7.25}core.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations Namespace Reference}{24}{section.7.25}%
+\contentsline {section}{\numberline {7.26}core.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models Namespace Reference}{24}{section.7.26}%
+\contentsline {section}{\numberline {7.27}core.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}tests Namespace Reference}{24}{section.7.27}%
+\contentsline {section}{\numberline {7.28}core.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}views Namespace Reference}{24}{section.7.28}%
+\contentsline {section}{\numberline {7.29}dashboard Namespace Reference}{24}{section.7.29}%
+\contentsline {section}{\numberline {7.30}dashboard.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin Namespace Reference}{24}{section.7.30}%
+\contentsline {section}{\numberline {7.31}dashboard.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps Namespace Reference}{24}{section.7.31}%
+\contentsline {section}{\numberline {7.32}dashboard.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations Namespace Reference}{25}{section.7.32}%
+\contentsline {section}{\numberline {7.33}dashboard.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models Namespace Reference}{25}{section.7.33}%
+\contentsline {section}{\numberline {7.34}dashboard.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}tests Namespace Reference}{25}{section.7.34}%
+\contentsline {section}{\numberline {7.35}dashboard.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}views Namespace Reference}{25}{section.7.35}%
+\contentsline {section}{\numberline {7.36}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company Namespace Reference}{25}{section.7.36}%
+\contentsline {section}{\numberline {7.37}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}asgi Namespace Reference}{25}{section.7.37}%
+\contentsline {subsection}{\numberline {7.37.1}Detailed Description}{25}{subsection.7.37.1}%
+\contentsline {subsection}{\numberline {7.37.2}Variable Documentation}{25}{subsection.7.37.2}%
+\contentsline {subsubsection}{\numberline {7.37.2.1}application}{25}{subsubsection.7.37.2.1}%
+\contentsline {section}{\numberline {7.38}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}settings Namespace Reference}{26}{section.7.38}%
+\contentsline {subsection}{\numberline {7.38.1}Detailed Description}{26}{subsection.7.38.1}%
+\contentsline {subsection}{\numberline {7.38.2}Variable Documentation}{26}{subsection.7.38.2}%
+\contentsline {subsubsection}{\numberline {7.38.2.1}ALLOWED\_HOSTS}{26}{subsubsection.7.38.2.1}%
+\contentsline {subsubsection}{\numberline {7.38.2.2}AUTH\_PASSWORD\_VALIDATORS}{27}{subsubsection.7.38.2.2}%
+\contentsline {subsubsection}{\numberline {7.38.2.3}AUTH\_USER\_MODEL}{27}{subsubsection.7.38.2.3}%
+\contentsline {subsubsection}{\numberline {7.38.2.4}BASE\_DIR}{27}{subsubsection.7.38.2.4}%
+\contentsline {subsubsection}{\numberline {7.38.2.5}DATABASES}{27}{subsubsection.7.38.2.5}%
+\contentsline {subsubsection}{\numberline {7.38.2.6}DEBUG}{27}{subsubsection.7.38.2.6}%
+\contentsline {subsubsection}{\numberline {7.38.2.7}INSTALLED\_APPS}{28}{subsubsection.7.38.2.7}%
+\contentsline {subsubsection}{\numberline {7.38.2.8}LANGUAGE\_CODE}{28}{subsubsection.7.38.2.8}%
+\contentsline {subsubsection}{\numberline {7.38.2.9}LOGIN\_REDIRECT\_URL}{28}{subsubsection.7.38.2.9}%
+\contentsline {subsubsection}{\numberline {7.38.2.10}LOGIN\_URL}{28}{subsubsection.7.38.2.10}%
+\contentsline {subsubsection}{\numberline {7.38.2.11}LOGOUT\_REDIRECT\_URL}{28}{subsubsection.7.38.2.11}%
+\contentsline {subsubsection}{\numberline {7.38.2.12}MEDIA\_ROOT}{28}{subsubsection.7.38.2.12}%
+\contentsline {subsubsection}{\numberline {7.38.2.13}MEDIA\_URL}{29}{subsubsection.7.38.2.13}%
+\contentsline {subsubsection}{\numberline {7.38.2.14}MIDDLEWARE}{29}{subsubsection.7.38.2.14}%
+\contentsline {subsubsection}{\numberline {7.38.2.15}ROOT\_URLCONF}{29}{subsubsection.7.38.2.15}%
+\contentsline {subsubsection}{\numberline {7.38.2.16}SECRET\_KEY}{29}{subsubsection.7.38.2.16}%
+\contentsline {subsubsection}{\numberline {7.38.2.17}STATIC\_URL}{29}{subsubsection.7.38.2.17}%
+\contentsline {subsubsection}{\numberline {7.38.2.18}STATICFILES\_DIRS}{29}{subsubsection.7.38.2.18}%
+\contentsline {subsubsection}{\numberline {7.38.2.19}TEMPLATES}{30}{subsubsection.7.38.2.19}%
+\contentsline {subsubsection}{\numberline {7.38.2.20}TIME\_ZONE}{30}{subsubsection.7.38.2.20}%
+\contentsline {subsubsection}{\numberline {7.38.2.21}USE\_I18N}{30}{subsubsection.7.38.2.21}%
+\contentsline {subsubsection}{\numberline {7.38.2.22}USE\_TZ}{30}{subsubsection.7.38.2.22}%
+\contentsline {subsubsection}{\numberline {7.38.2.23}WSGI\_APPLICATION}{30}{subsubsection.7.38.2.23}%
+\contentsline {section}{\numberline {7.39}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}urls Namespace Reference}{30}{section.7.39}%
+\contentsline {subsection}{\numberline {7.39.1}Variable Documentation}{31}{subsection.7.39.1}%
+\contentsline {subsubsection}{\numberline {7.39.1.1}urlpatterns}{31}{subsubsection.7.39.1.1}%
+\contentsline {section}{\numberline {7.40}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}wsgi Namespace Reference}{31}{section.7.40}%
+\contentsline {subsection}{\numberline {7.40.1}Detailed Description}{31}{subsection.7.40.1}%
+\contentsline {subsection}{\numberline {7.40.2}Variable Documentation}{31}{subsection.7.40.2}%
+\contentsline {subsubsection}{\numberline {7.40.2.1}application}{31}{subsubsection.7.40.2.1}%
+\contentsline {section}{\numberline {7.41}notifications Namespace Reference}{31}{section.7.41}%
+\contentsline {subsection}{\numberline {7.41.1}Function Documentation}{32}{subsection.7.41.1}%
+\contentsline {subsubsection}{\numberline {7.41.1.1}send\_booking\_notifications()}{32}{subsubsection.7.41.1.1}%
+\contentsline {section}{\numberline {7.42}pricing Namespace Reference}{32}{section.7.42}%
+\contentsline {subsection}{\numberline {7.42.1}Function Documentation}{32}{subsection.7.42.1}%
+\contentsline {subsubsection}{\numberline {7.42.1.1}calculate\_booking\_price()}{32}{subsubsection.7.42.1.1}%
+\contentsline {section}{\numberline {7.43}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site Namespace Reference}{32}{section.7.43}%
+\contentsline {section}{\numberline {7.44}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin Namespace Reference}{33}{section.7.44}%
+\contentsline {section}{\numberline {7.45}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps Namespace Reference}{33}{section.7.45}%
+\contentsline {section}{\numberline {7.46}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations Namespace Reference}{33}{section.7.46}%
+\contentsline {section}{\numberline {7.47}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations.0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial Namespace Reference}{33}{section.7.47}%
+\contentsline {section}{\numberline {7.48}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models Namespace Reference}{33}{section.7.48}%
+\contentsline {section}{\numberline {7.49}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}tests Namespace Reference}{33}{section.7.49}%
+\contentsline {section}{\numberline {7.50}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}urls Namespace Reference}{33}{section.7.50}%
+\contentsline {subsection}{\numberline {7.50.1}Variable Documentation}{33}{subsection.7.50.1}%
+\contentsline {subsubsection}{\numberline {7.50.1.1}urlpatterns}{33}{subsubsection.7.50.1.1}%
+\contentsline {section}{\numberline {7.51}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}views Namespace Reference}{34}{section.7.51}%
+\contentsline {subsection}{\numberline {7.51.1}Function Documentation}{34}{subsection.7.51.1}%
+\contentsline {subsubsection}{\numberline {7.51.1.1}contact()}{34}{subsubsection.7.51.1.1}%
+\contentsline {subsubsection}{\numberline {7.51.1.2}crew()}{34}{subsubsection.7.51.1.2}%
+\contentsline {subsubsection}{\numberline {7.51.1.3}home()}{34}{subsubsection.7.51.1.3}%
+\contentsline {subsubsection}{\numberline {7.51.1.4}service\_areas()}{34}{subsubsection.7.51.1.4}%
+\contentsline {subsubsection}{\numberline {7.51.1.5}services()}{34}{subsubsection.7.51.1.5}%
+\contentsline {chapter}{\numberline {8}Class Documentation}{35}{chapter.8}%
+\contentsline {section}{\numberline {8.1}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Accounts\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Config Class Reference}{35}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Detailed Description}{36}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}Member Data Documentation}{36}{subsection.8.1.2}%
+\contentsline {subsubsection}{\numberline {8.1.2.1}name}{36}{subsubsection.8.1.2.1}%
+\contentsline {section}{\numberline {8.2}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Availability\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Slot Class Reference}{37}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}Detailed Description}{38}{subsection.8.2.1}%
+\contentsline {subsection}{\numberline {8.2.2}Member Function Documentation}{38}{subsection.8.2.2}%
+\contentsline {subsubsection}{\numberline {8.2.2.1}\_\_str\_\_()}{38}{subsubsection.8.2.2.1}%
+\contentsline {subsection}{\numberline {8.2.3}Member Data Documentation}{38}{subsection.8.2.3}%
+\contentsline {subsubsection}{\numberline {8.2.3.1}date}{38}{subsubsection.8.2.3.1}%
+\contentsline {subsubsection}{\numberline {8.2.3.2}end\_time}{38}{subsubsection.8.2.3.2}%
+\contentsline {subsubsection}{\numberline {8.2.3.3}is\_active}{39}{subsubsection.8.2.3.3}%
+\contentsline {subsubsection}{\numberline {8.2.3.4}max\_capacity}{39}{subsubsection.8.2.3.4}%
+\contentsline {subsubsection}{\numberline {8.2.3.5}start\_time}{39}{subsubsection.8.2.3.5}%
+\contentsline {section}{\numberline {8.3}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Booking Class Reference}{39}{section.8.3}%
+\contentsline {subsection}{\numberline {8.3.1}Detailed Description}{41}{subsection.8.3.1}%
+\contentsline {subsection}{\numberline {8.3.2}Member Function Documentation}{41}{subsection.8.3.2}%
+\contentsline {subsubsection}{\numberline {8.3.2.1}\_\_str\_\_()}{41}{subsubsection.8.3.2.1}%
+\contentsline {subsection}{\numberline {8.3.3}Member Data Documentation}{41}{subsection.8.3.3}%
+\contentsline {subsubsection}{\numberline {8.3.3.1}created\_at}{41}{subsubsection.8.3.3.1}%
+\contentsline {subsubsection}{\numberline {8.3.3.2}customer}{41}{subsubsection.8.3.3.2}%
+\contentsline {subsubsection}{\numberline {8.3.3.3}distance\_km}{41}{subsubsection.8.3.3.3}%
+\contentsline {subsubsection}{\numberline {8.3.3.4}dropoff\_address}{41}{subsubsection.8.3.3.4}%
+\contentsline {subsubsection}{\numberline {8.3.3.5}estimated\_price}{42}{subsubsection.8.3.3.5}%
+\contentsline {subsubsection}{\numberline {8.3.3.6}floor\_count}{42}{subsubsection.8.3.3.6}%
+\contentsline {subsubsection}{\numberline {8.3.3.7}has\_elevator}{42}{subsubsection.8.3.3.7}%
+\contentsline {subsubsection}{\numberline {8.3.3.8}home\_size}{42}{subsubsection.8.3.3.8}%
+\contentsline {subsubsection}{\numberline {8.3.3.9}notes}{42}{subsubsection.8.3.3.9}%
+\contentsline {subsubsection}{\numberline {8.3.3.10}on\_delete}{42}{subsubsection.8.3.3.10}%
+\contentsline {subsubsection}{\numberline {8.3.3.11}pickup\_address}{42}{subsubsection.8.3.3.11}%
+\contentsline {subsubsection}{\numberline {8.3.3.12}related\_name}{43}{subsubsection.8.3.3.12}%
+\contentsline {subsubsection}{\numberline {8.3.3.13}service}{43}{subsubsection.8.3.3.13}%
+\contentsline {subsubsection}{\numberline {8.3.3.14}slot}{43}{subsubsection.8.3.3.14}%
+\contentsline {subsubsection}{\numberline {8.3.3.15}status}{43}{subsubsection.8.3.3.15}%
+\contentsline {subsubsection}{\numberline {8.3.3.16}updated\_at}{43}{subsubsection.8.3.3.16}%
+\contentsline {section}{\numberline {8.4}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Booking\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Admin Class Reference}{44}{section.8.4}%
+\contentsline {subsection}{\numberline {8.4.1}Detailed Description}{45}{subsection.8.4.1}%
+\contentsline {subsection}{\numberline {8.4.2}Member Data Documentation}{45}{subsection.8.4.2}%
+\contentsline {subsubsection}{\numberline {8.4.2.1}actions}{45}{subsubsection.8.4.2.1}%
+\contentsline {subsubsection}{\numberline {8.4.2.2}list\_display}{45}{subsubsection.8.4.2.2}%
+\contentsline {subsubsection}{\numberline {8.4.2.3}list\_filter}{45}{subsubsection.8.4.2.3}%
+\contentsline {subsubsection}{\numberline {8.4.2.4}search\_fields}{45}{subsubsection.8.4.2.4}%
+\contentsline {section}{\numberline {8.5}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Booking\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Config Class Reference}{46}{section.8.5}%
+\contentsline {subsection}{\numberline {8.5.1}Detailed Description}{46}{subsection.8.5.1}%
+\contentsline {subsection}{\numberline {8.5.2}Member Data Documentation}{47}{subsection.8.5.2}%
+\contentsline {subsubsection}{\numberline {8.5.2.1}name}{47}{subsubsection.8.5.2.1}%
+\contentsline {section}{\numberline {8.6}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}forms.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Booking\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Form Class Reference}{47}{section.8.6}%
+\contentsline {subsection}{\numberline {8.6.1}Detailed Description}{48}{subsection.8.6.1}%
+\contentsline {subsection}{\numberline {8.6.2}Constructor \& Destructor Documentation}{48}{subsection.8.6.2}%
+\contentsline {subsubsection}{\numberline {8.6.2.1}\_\_init\_\_()}{48}{subsubsection.8.6.2.1}%
+\contentsline {subsection}{\numberline {8.6.3}Member Data Documentation}{49}{subsection.8.6.3}%
+\contentsline {subsubsection}{\numberline {8.6.3.1}home\_size}{49}{subsubsection.8.6.3.1}%
+\contentsline {section}{\numberline {8.7}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Notification\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Log.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Channel Class Reference}{49}{section.8.7}%
+\contentsline {subsection}{\numberline {8.7.1}Detailed Description}{50}{subsection.8.7.1}%
+\contentsline {subsection}{\numberline {8.7.2}Member Data Documentation}{50}{subsection.8.7.2}%
+\contentsline {subsubsection}{\numberline {8.7.2.1}EMAIL}{50}{subsubsection.8.7.2.1}%
+\contentsline {subsubsection}{\numberline {8.7.2.2}SMS}{50}{subsubsection.8.7.2.2}%
+\contentsline {section}{\numberline {8.8}core.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Core\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Config Class Reference}{51}{section.8.8}%
+\contentsline {subsection}{\numberline {8.8.1}Detailed Description}{51}{subsection.8.8.1}%
+\contentsline {subsection}{\numberline {8.8.2}Member Data Documentation}{52}{subsection.8.8.2}%
+\contentsline {subsubsection}{\numberline {8.8.2.1}name}{52}{subsubsection.8.8.2.1}%
+\contentsline {section}{\numberline {8.9}dashboard.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Dashboard\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Config Class Reference}{52}{section.8.9}%
+\contentsline {subsection}{\numberline {8.9.1}Detailed Description}{53}{subsection.8.9.1}%
+\contentsline {subsection}{\numberline {8.9.2}Member Data Documentation}{53}{subsection.8.9.2}%
+\contentsline {subsubsection}{\numberline {8.9.2.1}name}{53}{subsubsection.8.9.2.1}%
+\contentsline {section}{\numberline {8.10}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}forms.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Register\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Form.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Meta Class Reference}{54}{section.8.10}%
+\contentsline {subsection}{\numberline {8.10.1}Detailed Description}{54}{subsection.8.10.1}%
+\contentsline {subsection}{\numberline {8.10.2}Member Data Documentation}{54}{subsection.8.10.2}%
+\contentsline {subsubsection}{\numberline {8.10.2.1}fields}{54}{subsubsection.8.10.2.1}%
+\contentsline {subsubsection}{\numberline {8.10.2.2}model}{54}{subsubsection.8.10.2.2}%
+\contentsline {section}{\numberline {8.11}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}forms.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Booking\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Form.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Meta Class Reference}{55}{section.8.11}%
+\contentsline {subsection}{\numberline {8.11.1}Detailed Description}{55}{subsection.8.11.1}%
+\contentsline {subsection}{\numberline {8.11.2}Member Data Documentation}{55}{subsection.8.11.2}%
+\contentsline {subsubsection}{\numberline {8.11.2.1}fields}{55}{subsubsection.8.11.2.1}%
+\contentsline {subsubsection}{\numberline {8.11.2.2}model}{55}{subsubsection.8.11.2.2}%
+\contentsline {section}{\numberline {8.12}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Availability\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Slot.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Meta Class Reference}{56}{section.8.12}%
+\contentsline {subsection}{\numberline {8.12.1}Detailed Description}{56}{subsection.8.12.1}%
+\contentsline {subsection}{\numberline {8.12.2}Member Data Documentation}{56}{subsection.8.12.2}%
+\contentsline {subsubsection}{\numberline {8.12.2.1}ordering}{56}{subsubsection.8.12.2.1}%
+\contentsline {section}{\numberline {8.13}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations.0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Migration Class Reference}{57}{section.8.13}%
+\contentsline {subsection}{\numberline {8.13.1}Detailed Description}{58}{subsection.8.13.1}%
+\contentsline {subsection}{\numberline {8.13.2}Member Data Documentation}{58}{subsection.8.13.2}%
+\contentsline {subsubsection}{\numberline {8.13.2.1}dependencies}{58}{subsubsection.8.13.2.1}%
+\contentsline {subsubsection}{\numberline {8.13.2.2}initial}{58}{subsubsection.8.13.2.2}%
+\contentsline {subsubsection}{\numberline {8.13.2.3}operations}{58}{subsubsection.8.13.2.3}%
+\contentsline {section}{\numberline {8.14}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations.0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Migration Class Reference}{59}{section.8.14}%
+\contentsline {subsection}{\numberline {8.14.1}Detailed Description}{60}{subsection.8.14.1}%
+\contentsline {subsection}{\numberline {8.14.2}Member Data Documentation}{60}{subsection.8.14.2}%
+\contentsline {subsubsection}{\numberline {8.14.2.1}dependencies}{60}{subsubsection.8.14.2.1}%
+\contentsline {subsubsection}{\numberline {8.14.2.2}initial}{60}{subsubsection.8.14.2.2}%
+\contentsline {subsubsection}{\numberline {8.14.2.3}operations}{60}{subsubsection.8.14.2.3}%
+\contentsline {section}{\numberline {8.15}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations.0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Migration Class Reference}{61}{section.8.15}%
+\contentsline {subsection}{\numberline {8.15.1}Detailed Description}{62}{subsection.8.15.1}%
+\contentsline {subsection}{\numberline {8.15.2}Member Data Documentation}{62}{subsection.8.15.2}%
+\contentsline {subsubsection}{\numberline {8.15.2.1}dependencies}{62}{subsubsection.8.15.2.1}%
+\contentsline {subsubsection}{\numberline {8.15.2.2}initial}{62}{subsubsection.8.15.2.2}%
+\contentsline {subsubsection}{\numberline {8.15.2.3}operations}{62}{subsubsection.8.15.2.3}%
+\contentsline {section}{\numberline {8.16}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Service Class Reference}{63}{section.8.16}%
+\contentsline {subsection}{\numberline {8.16.1}Detailed Description}{64}{subsection.8.16.1}%
+\contentsline {subsection}{\numberline {8.16.2}Member Function Documentation}{64}{subsection.8.16.2}%
+\contentsline {subsubsection}{\numberline {8.16.2.1}\_\_str\_\_()}{64}{subsubsection.8.16.2.1}%
+\contentsline {subsection}{\numberline {8.16.3}Member Data Documentation}{64}{subsection.8.16.3}%
+\contentsline {subsubsection}{\numberline {8.16.3.1}base\_price}{64}{subsubsection.8.16.3.1}%
+\contentsline {subsubsection}{\numberline {8.16.3.2}description}{64}{subsubsection.8.16.3.2}%
+\contentsline {subsubsection}{\numberline {8.16.3.3}estimated\_duration\_hours}{64}{subsubsection.8.16.3.3}%
+\contentsline {subsubsection}{\numberline {8.16.3.4}is\_active}{65}{subsubsection.8.16.3.4}%
+\contentsline {subsubsection}{\numberline {8.16.3.5}name}{65}{subsubsection.8.16.3.5}%
+\contentsline {section}{\numberline {8.17}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Notification\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Log Class Reference}{65}{section.8.17}%
+\contentsline {subsection}{\numberline {8.17.1}Detailed Description}{66}{subsection.8.17.1}%
+\contentsline {subsection}{\numberline {8.17.2}Member Function Documentation}{67}{subsection.8.17.2}%
+\contentsline {subsubsection}{\numberline {8.17.2.1}\_\_str\_\_()}{67}{subsubsection.8.17.2.1}%
+\contentsline {subsection}{\numberline {8.17.3}Member Data Documentation}{67}{subsection.8.17.3}%
+\contentsline {subsubsection}{\numberline {8.17.3.1}booking}{67}{subsubsection.8.17.3.1}%
+\contentsline {subsubsection}{\numberline {8.17.3.2}channel}{67}{subsubsection.8.17.3.2}%
+\contentsline {subsubsection}{\numberline {8.17.3.3}created\_at}{67}{subsubsection.8.17.3.3}%
+\contentsline {subsubsection}{\numberline {8.17.3.4}is\_sent}{67}{subsubsection.8.17.3.4}%
+\contentsline {subsubsection}{\numberline {8.17.3.5}message}{67}{subsubsection.8.17.3.5}%
+\contentsline {subsubsection}{\numberline {8.17.3.6}on\_delete}{67}{subsubsection.8.17.3.6}%
+\contentsline {subsubsection}{\numberline {8.17.3.7}recipient}{68}{subsubsection.8.17.3.7}%
+\contentsline {subsubsection}{\numberline {8.17.3.8}related\_name}{68}{subsubsection.8.17.3.8}%
+\contentsline {section}{\numberline {8.18}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Payment Class Reference}{68}{section.8.18}%
+\contentsline {subsection}{\numberline {8.18.1}Detailed Description}{69}{subsection.8.18.1}%
+\contentsline {subsection}{\numberline {8.18.2}Member Function Documentation}{70}{subsection.8.18.2}%
+\contentsline {subsubsection}{\numberline {8.18.2.1}\_\_str\_\_()}{70}{subsubsection.8.18.2.1}%
+\contentsline {subsection}{\numberline {8.18.3}Member Data Documentation}{70}{subsection.8.18.3}%
+\contentsline {subsubsection}{\numberline {8.18.3.1}amount}{70}{subsubsection.8.18.3.1}%
+\contentsline {subsubsection}{\numberline {8.18.3.2}booking}{70}{subsubsection.8.18.3.2}%
+\contentsline {subsubsection}{\numberline {8.18.3.3}created\_at}{70}{subsubsection.8.18.3.3}%
+\contentsline {subsubsection}{\numberline {8.18.3.4}on\_delete}{70}{subsubsection.8.18.3.4}%
+\contentsline {subsubsection}{\numberline {8.18.3.5}payment\_method}{70}{subsubsection.8.18.3.5}%
+\contentsline {subsubsection}{\numberline {8.18.3.6}related\_name}{70}{subsubsection.8.18.3.6}%
+\contentsline {subsubsection}{\numberline {8.18.3.7}status}{71}{subsubsection.8.18.3.7}%
+\contentsline {subsubsection}{\numberline {8.18.3.8}transaction\_id}{71}{subsubsection.8.18.3.8}%
+\contentsline {section}{\numberline {8.19}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Site\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Config Class Reference}{71}{section.8.19}%
+\contentsline {subsection}{\numberline {8.19.1}Detailed Description}{72}{subsection.8.19.1}%
+\contentsline {subsection}{\numberline {8.19.2}Member Data Documentation}{72}{subsection.8.19.2}%
+\contentsline {subsubsection}{\numberline {8.19.2.1}name}{72}{subsubsection.8.19.2.1}%
+\contentsline {section}{\numberline {8.20}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}forms.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Register\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Form Class Reference}{73}{section.8.20}%
+\contentsline {subsection}{\numberline {8.20.1}Detailed Description}{74}{subsection.8.20.1}%
+\contentsline {subsection}{\numberline {8.20.2}Constructor \& Destructor Documentation}{74}{subsection.8.20.2}%
+\contentsline {subsubsection}{\numberline {8.20.2.1}\_\_init\_\_()}{74}{subsubsection.8.20.2.1}%
+\contentsline {section}{\numberline {8.21}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}User.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Role Class Reference}{75}{section.8.21}%
+\contentsline {subsection}{\numberline {8.21.1}Detailed Description}{76}{subsection.8.21.1}%
+\contentsline {subsection}{\numberline {8.21.2}Member Data Documentation}{76}{subsection.8.21.2}%
+\contentsline {subsubsection}{\numberline {8.21.2.1}ADMIN}{76}{subsubsection.8.21.2.1}%
+\contentsline {subsubsection}{\numberline {8.21.2.2}CUSTOMER}{76}{subsubsection.8.21.2.2}%
+\contentsline {section}{\numberline {8.22}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Site\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Content Class Reference}{76}{section.8.22}%
+\contentsline {subsection}{\numberline {8.22.1}Detailed Description}{77}{subsection.8.22.1}%
+\contentsline {subsection}{\numberline {8.22.2}Member Function Documentation}{77}{subsection.8.22.2}%
+\contentsline {subsubsection}{\numberline {8.22.2.1}\_\_str\_\_()}{77}{subsubsection.8.22.2.1}%
+\contentsline {subsection}{\numberline {8.22.3}Member Data Documentation}{78}{subsection.8.22.3}%
+\contentsline {subsubsection}{\numberline {8.22.3.1}body}{78}{subsubsection.8.22.3.1}%
+\contentsline {subsubsection}{\numberline {8.22.3.2}is\_active}{78}{subsubsection.8.22.3.2}%
+\contentsline {subsubsection}{\numberline {8.22.3.3}page\_name}{78}{subsubsection.8.22.3.3}%
+\contentsline {subsubsection}{\numberline {8.22.3.4}title}{78}{subsubsection.8.22.3.4}%
+\contentsline {subsubsection}{\numberline {8.22.3.5}updated\_at}{78}{subsubsection.8.22.3.5}%
+\contentsline {section}{\numberline {8.23}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Status Class Reference}{79}{section.8.23}%
+\contentsline {subsection}{\numberline {8.23.1}Detailed Description}{80}{subsection.8.23.1}%
+\contentsline {subsection}{\numberline {8.23.2}Member Data Documentation}{80}{subsection.8.23.2}%
+\contentsline {subsubsection}{\numberline {8.23.2.1}CANCELLED}{80}{subsubsection.8.23.2.1}%
+\contentsline {subsubsection}{\numberline {8.23.2.2}COMPLETED}{80}{subsubsection.8.23.2.2}%
+\contentsline {subsubsection}{\numberline {8.23.2.3}CONFIRMED}{80}{subsubsection.8.23.2.3}%
+\contentsline {subsubsection}{\numberline {8.23.2.4}PAID}{80}{subsubsection.8.23.2.4}%
+\contentsline {subsubsection}{\numberline {8.23.2.5}PENDING}{80}{subsubsection.8.23.2.5}%
+\contentsline {section}{\numberline {8.24}booking.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Payment.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Status Class Reference}{81}{section.8.24}%
+\contentsline {subsection}{\numberline {8.24.1}Detailed Description}{82}{subsection.8.24.1}%
+\contentsline {subsection}{\numberline {8.24.2}Member Data Documentation}{82}{subsection.8.24.2}%
+\contentsline {subsubsection}{\numberline {8.24.2.1}FAILED}{82}{subsubsection.8.24.2.1}%
+\contentsline {subsubsection}{\numberline {8.24.2.2}PENDING}{82}{subsubsection.8.24.2.2}%
+\contentsline {subsubsection}{\numberline {8.24.2.3}SUCCESS}{82}{subsubsection.8.24.2.3}%
+\contentsline {section}{\numberline {8.25}accounts.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}User Class Reference}{82}{section.8.25}%
+\contentsline {subsection}{\numberline {8.25.1}Detailed Description}{83}{subsection.8.25.1}%
+\contentsline {subsection}{\numberline {8.25.2}Member Function Documentation}{84}{subsection.8.25.2}%
+\contentsline {subsubsection}{\numberline {8.25.2.1}\_\_str\_\_()}{84}{subsubsection.8.25.2.1}%
+\contentsline {subsection}{\numberline {8.25.3}Member Data Documentation}{84}{subsection.8.25.3}%
+\contentsline {subsubsection}{\numberline {8.25.3.1}address}{84}{subsubsection.8.25.3.1}%
+\contentsline {subsubsection}{\numberline {8.25.3.2}choices}{84}{subsubsection.8.25.3.2}%
+\contentsline {subsubsection}{\numberline {8.25.3.3}default}{84}{subsubsection.8.25.3.3}%
+\contentsline {subsubsection}{\numberline {8.25.3.4}max\_length}{84}{subsubsection.8.25.3.4}%
+\contentsline {subsubsection}{\numberline {8.25.3.5}phone\_number}{84}{subsubsection.8.25.3.5}%
+\contentsline {subsubsection}{\numberline {8.25.3.6}role}{84}{subsubsection.8.25.3.6}%
+\contentsline {chapter}{\numberline {9}File Documentation}{85}{chapter.9}%
+\contentsline {section}{\numberline {9.1}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin.py File Reference}{85}{section.9.1}%
+\contentsline {section}{\numberline {9.2}admin.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{85}{section.9.2}%
+\contentsline {section}{\numberline {9.3}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin.py File Reference}{85}{section.9.3}%
+\contentsline {section}{\numberline {9.4}admin.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{86}{section.9.4}%
+\contentsline {section}{\numberline {9.5}core/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin.py File Reference}{86}{section.9.5}%
+\contentsline {section}{\numberline {9.6}admin.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{87}{section.9.6}%
+\contentsline {section}{\numberline {9.7}dashboard/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin.py File Reference}{87}{section.9.7}%
+\contentsline {section}{\numberline {9.8}admin.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{87}{section.9.8}%
+\contentsline {section}{\numberline {9.9}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}admin.py File Reference}{87}{section.9.9}%
+\contentsline {section}{\numberline {9.10}admin.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{87}{section.9.10}%
+\contentsline {section}{\numberline {9.11}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps.py File Reference}{87}{section.9.11}%
+\contentsline {section}{\numberline {9.12}apps.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{88}{section.9.12}%
+\contentsline {section}{\numberline {9.13}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps.py File Reference}{88}{section.9.13}%
+\contentsline {section}{\numberline {9.14}apps.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{88}{section.9.14}%
+\contentsline {section}{\numberline {9.15}core/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps.py File Reference}{88}{section.9.15}%
+\contentsline {section}{\numberline {9.16}apps.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{89}{section.9.16}%
+\contentsline {section}{\numberline {9.17}dashboard/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps.py File Reference}{89}{section.9.17}%
+\contentsline {section}{\numberline {9.18}apps.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{89}{section.9.18}%
+\contentsline {section}{\numberline {9.19}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}apps.py File Reference}{89}{section.9.19}%
+\contentsline {section}{\numberline {9.20}apps.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{89}{section.9.20}%
+\contentsline {section}{\numberline {9.21}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}forms.py File Reference}{90}{section.9.21}%
+\contentsline {section}{\numberline {9.22}forms.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{90}{section.9.22}%
+\contentsline {section}{\numberline {9.23}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}forms.py File Reference}{90}{section.9.23}%
+\contentsline {section}{\numberline {9.24}forms.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{91}{section.9.24}%
+\contentsline {section}{\numberline {9.25}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial.py File Reference}{91}{section.9.25}%
+\contentsline {section}{\numberline {9.26}0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{92}{section.9.26}%
+\contentsline {section}{\numberline {9.27}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial.py File Reference}{92}{section.9.27}%
+\contentsline {section}{\numberline {9.28}0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{93}{section.9.28}%
+\contentsline {section}{\numberline {9.29}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial.py File Reference}{94}{section.9.29}%
+\contentsline {section}{\numberline {9.30}0001\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}initial.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{94}{section.9.30}%
+\contentsline {section}{\numberline {9.31}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{95}{section.9.31}%
+\contentsline {section}{\numberline {9.32}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{95}{section.9.32}%
+\contentsline {section}{\numberline {9.33}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{95}{section.9.33}%
+\contentsline {section}{\numberline {9.34}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{95}{section.9.34}%
+\contentsline {section}{\numberline {9.35}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{95}{section.9.35}%
+\contentsline {section}{\numberline {9.36}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{95}{section.9.36}%
+\contentsline {section}{\numberline {9.37}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{95}{section.9.37}%
+\contentsline {section}{\numberline {9.38}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{96}{section.9.38}%
+\contentsline {section}{\numberline {9.39}core/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{96}{section.9.39}%
+\contentsline {section}{\numberline {9.40}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{96}{section.9.40}%
+\contentsline {section}{\numberline {9.41}core/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{96}{section.9.41}%
+\contentsline {section}{\numberline {9.42}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{96}{section.9.42}%
+\contentsline {section}{\numberline {9.43}dashboard/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{96}{section.9.43}%
+\contentsline {section}{\numberline {9.44}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{96}{section.9.44}%
+\contentsline {section}{\numberline {9.45}dashboard/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{97}{section.9.45}%
+\contentsline {section}{\numberline {9.46}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{97}{section.9.46}%
+\contentsline {section}{\numberline {9.47}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{97}{section.9.47}%
+\contentsline {section}{\numberline {9.48}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{97}{section.9.48}%
+\contentsline {section}{\numberline {9.49}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{97}{section.9.49}%
+\contentsline {section}{\numberline {9.50}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{97}{section.9.50}%
+\contentsline {section}{\numberline {9.51}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}migrations/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.py File Reference}{97}{section.9.51}%
+\contentsline {section}{\numberline {9.52}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}init\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{98}{section.9.52}%
+\contentsline {section}{\numberline {9.53}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.py File Reference}{98}{section.9.53}%
+\contentsline {section}{\numberline {9.54}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{98}{section.9.54}%
+\contentsline {section}{\numberline {9.55}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.py File Reference}{98}{section.9.55}%
+\contentsline {section}{\numberline {9.56}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{99}{section.9.56}%
+\contentsline {section}{\numberline {9.57}core/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.py File Reference}{100}{section.9.57}%
+\contentsline {section}{\numberline {9.58}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{100}{section.9.58}%
+\contentsline {section}{\numberline {9.59}dashboard/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.py File Reference}{101}{section.9.59}%
+\contentsline {section}{\numberline {9.60}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{101}{section.9.60}%
+\contentsline {section}{\numberline {9.61}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}models.py File Reference}{101}{section.9.61}%
+\contentsline {section}{\numberline {9.62}models.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{101}{section.9.62}%
+\contentsline {section}{\numberline {9.63}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}tests.py File Reference}{101}{section.9.63}%
+\contentsline {section}{\numberline {9.64}tests.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{102}{section.9.64}%
+\contentsline {section}{\numberline {9.65}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}tests.py File Reference}{102}{section.9.65}%
+\contentsline {section}{\numberline {9.66}tests.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{102}{section.9.66}%
+\contentsline {section}{\numberline {9.67}core/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}tests.py File Reference}{102}{section.9.67}%
+\contentsline {section}{\numberline {9.68}tests.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{102}{section.9.68}%
+\contentsline {section}{\numberline {9.69}dashboard/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}tests.py File Reference}{102}{section.9.69}%
+\contentsline {section}{\numberline {9.70}tests.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{103}{section.9.70}%
+\contentsline {section}{\numberline {9.71}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}tests.py File Reference}{103}{section.9.71}%
+\contentsline {section}{\numberline {9.72}tests.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{103}{section.9.72}%
+\contentsline {section}{\numberline {9.73}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}urls.py File Reference}{103}{section.9.73}%
+\contentsline {section}{\numberline {9.74}urls.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{103}{section.9.74}%
+\contentsline {section}{\numberline {9.75}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}urls.py File Reference}{104}{section.9.75}%
+\contentsline {section}{\numberline {9.76}urls.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{104}{section.9.76}%
+\contentsline {section}{\numberline {9.77}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}urls.py File Reference}{104}{section.9.77}%
+\contentsline {section}{\numberline {9.78}urls.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{104}{section.9.78}%
+\contentsline {section}{\numberline {9.79}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}urls.py File Reference}{105}{section.9.79}%
+\contentsline {section}{\numberline {9.80}urls.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{105}{section.9.80}%
+\contentsline {section}{\numberline {9.81}accounts/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}views.py File Reference}{105}{section.9.81}%
+\contentsline {section}{\numberline {9.82}views.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{105}{section.9.82}%
+\contentsline {section}{\numberline {9.83}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}views.py File Reference}{106}{section.9.83}%
+\contentsline {section}{\numberline {9.84}views.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{106}{section.9.84}%
+\contentsline {section}{\numberline {9.85}core/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}views.py File Reference}{108}{section.9.85}%
+\contentsline {section}{\numberline {9.86}views.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{108}{section.9.86}%
+\contentsline {section}{\numberline {9.87}dashboard/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}views.py File Reference}{108}{section.9.87}%
+\contentsline {section}{\numberline {9.88}views.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{108}{section.9.88}%
+\contentsline {section}{\numberline {9.89}public\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}site/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}views.py File Reference}{108}{section.9.89}%
+\contentsline {section}{\numberline {9.90}views.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{109}{section.9.90}%
+\contentsline {section}{\numberline {9.91}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}services/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}availability.py File Reference}{109}{section.9.91}%
+\contentsline {section}{\numberline {9.92}availability.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{109}{section.9.92}%
+\contentsline {section}{\numberline {9.93}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}services/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}notifications.py File Reference}{110}{section.9.93}%
+\contentsline {section}{\numberline {9.94}notifications.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{110}{section.9.94}%
+\contentsline {section}{\numberline {9.95}booking/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}services/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}pricing.py File Reference}{110}{section.9.95}%
+\contentsline {section}{\numberline {9.96}pricing.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{111}{section.9.96}%
+\contentsline {section}{\numberline {9.97}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}asgi.py File Reference}{111}{section.9.97}%
+\contentsline {section}{\numberline {9.98}asgi.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{112}{section.9.98}%
+\contentsline {section}{\numberline {9.99}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}settings.py File Reference}{112}{section.9.99}%
+\contentsline {section}{\numberline {9.100}settings.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{113}{section.9.100}%
+\contentsline {section}{\numberline {9.101}moving\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}company/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}wsgi.py File Reference}{114}{section.9.101}%
+\contentsline {section}{\numberline {9.102}wsgi.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}py}{114}{section.9.102}%
+\contentsline {chapter}{Index}{117}{section*.235}%

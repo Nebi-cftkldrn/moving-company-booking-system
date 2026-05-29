@@ -1,0 +1,61 @@
+\doxysection{forms.\+py}
+\hypertarget{booking_2forms_8py_source}{}\label{booking_2forms_8py_source}\index{booking/forms.py@{booking/forms.py}}
+\doxymbox{\hyperlink{booking_2forms_8py}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00001}\doxymbox{\hyperlink{namespacebooking_1_1forms}{00001}}\ \textcolor{keyword}{from}\ django\ \textcolor{keyword}{import}\ forms}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00002}00002\ \textcolor{keyword}{from}\ .models\ \textcolor{keyword}{import}\ Booking}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00004}00004\ }
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00005}\doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form}{00005}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form}{BookingForm}}(forms.ModelForm):}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00006}\doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form_afe72632cdd75009d6b3020a2fd923acc}{00006}}\ \ \ \ \ home\_size\ =\ forms.ChoiceField(}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00007}00007\ \ \ \ \ \ \ \ \ choices=[}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00008}00008\ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{"{}Studio"{}},\ \textcolor{stringliteral}{"{}Studio"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00009}00009\ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{"{}1\ Bedroom"{}},\ \textcolor{stringliteral}{"{}1\ Bedroom"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00010}00010\ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{"{}2\ Bedroom"{}},\ \textcolor{stringliteral}{"{}2\ Bedroom"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00011}00011\ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{"{}3\ Bedroom"{}},\ \textcolor{stringliteral}{"{}3\ Bedroom"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00012}00012\ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{"{}4+\ Bedroom"{}},\ \textcolor{stringliteral}{"{}4+\ Bedroom"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00013}00013\ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{"{}Office"{}},\ \textcolor{stringliteral}{"{}Office"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00014}00014\ \ \ \ \ \ \ \ \ ]}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00015}00015\ \ \ \ \ )}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00017}\doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form_1_1_meta}{00017}}\ \ \ \ \ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form_1_1_meta}{Meta}}:}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00018}\doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form_1_1_meta_ad45db8b757ced24e8fc0aa86268654ae}{00018}}\ \ \ \ \ \ \ \ \ model\ =\ Booking}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00019}\doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form_1_1_meta_a274ee0e001bf4d7ea16a3036a13c888d}{00019}}\ \ \ \ \ \ \ \ \ fields\ =\ [}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00020}00020\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}service"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00021}00021\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}slot"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00022}00022\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}pickup\_address"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00023}00023\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}dropoff\_address"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00024}00024\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}distance\_km"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00025}00025\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}home\_size"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00026}00026\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}floor\_count"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00027}00027\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}has\_elevator"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00028}00028\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}notes"{}},}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00029}00029\ \ \ \ \ \ \ \ \ ]}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00030}00030\ }
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00031}\doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form_a7aab8cfd783d174a04e3feab3ea9240a}{00031}}\ \ \ \ \ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form_a7aab8cfd783d174a04e3feab3ea9240a}{\_\_init\_\_}}(self,\ *args,\ **kwargs):}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00032}00032\ \ \ \ \ \ \ \ super().\doxymbox{\hyperlink{classbooking_1_1forms_1_1_booking_form_a7aab8cfd783d174a04e3feab3ea9240a}{\_\_init\_\_}}(*args,\ **kwargs)}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00033}00033\ }
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00034}00034\ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ field\ \textcolor{keywordflow}{in}\ self.fields.values():}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00035}00035\ \ \ \ \ \ \ \ \ \ field.widget.attrs.update(\{}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}class"{}}:\ \textcolor{stringliteral}{"{}form-\/control"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00037}00037\ \ \ \ \ \ \ \ \ \})}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00038}00038\ }
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00039}00039\ \ \ \ \ \ \ \ self.fields[\textcolor{stringliteral}{"{}has\_elevator"{}}].widget.attrs.update(\{}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00040}00040\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}class"{}}:\ \textcolor{stringliteral}{"{}form-\/check-\/input"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00041}00041\ \ \ \ \ \ \ \ \ \})}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00042}00042\ }
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00043}00043\ \ \ \ \ \ \ \ self.fields[\textcolor{stringliteral}{"{}pickup\_address"{}}].widget.attrs.update(\{}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00044}00044\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}rows"{}}:\ 3}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00045}00045\ \ \ \ \ \ \ \ \ \})}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00046}00046\ }
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00047}00047\ \ \ \ \ \ \ \ self.fields[\textcolor{stringliteral}{"{}dropoff\_address"{}}].widget.attrs.update(\{}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00048}00048\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}rows"{}}:\ 3}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00049}00049\ \ \ \ \ \ \ \ \})}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00051}00051\ \ \ \ \ \ \ \ self.fields[\textcolor{stringliteral}{"{}notes"{}}].widget.attrs.update(\{}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00052}00052\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}rows"{}}:\ 3}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00053}00053\ \ \ \ \ \ \ \ \ \})}
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00054}00054\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{booking_2forms_8py_source_l00055}00055\ \ \ \ \ \ \ \ self.fields[\textcolor{stringliteral}{"{}slot"{}}].label=\ \textcolor{stringliteral}{"{}Select\ Moving\ Date\ \&\ Time"{}}}
+
+\end{DoxyCode}

@@ -1,0 +1,93 @@
+\doxysection{0001\+\_\+initial.\+py}
+\hypertarget{booking_2migrations_20001__initial_8py_source}{}\label{booking_2migrations_20001__initial_8py_source}\index{booking/migrations/0001\_initial.py@{booking/migrations/0001\_initial.py}}
+\doxymbox{\hyperlink{booking_2migrations_20001__initial_8py}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00001}\doxymbox{\hyperlink{namespacebooking_1_1migrations}{00001}}\ \textcolor{comment}{\#\ Generated\ by\ Django\ 6.0.5\ on\ 2026-\/05-\/21\ 18:33}}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00003}00003\ \textcolor{keyword}{import}\ django.db.models.deletion}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00004}00004\ \textcolor{keyword}{import}\ django.utils.timezone}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00005}00005\ \textcolor{keyword}{from}\ django.conf\ \textcolor{keyword}{import}\ settings}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00006}00006\ \textcolor{keyword}{from}\ django.db\ \textcolor{keyword}{import}\ migrations,\ models}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00008}00008\ }
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00009}\doxymbox{\hyperlink{classbooking_1_1migrations_1_10001__initial_1_1_migration}{00009}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1migrations_1_10001__initial_1_1_migration}{Migration}}(migrations.Migration):}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00011}\doxymbox{\hyperlink{classbooking_1_1migrations_1_10001__initial_1_1_migration_a482e5d3d9a35b69100cd302c0bac8085}{00011}}\ \ \ \ \ initial\ =\ \textcolor{keyword}{True}}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00013}\doxymbox{\hyperlink{classbooking_1_1migrations_1_10001__initial_1_1_migration_afdc4b215ebfeb608c1da5414fef4c8b3}{00013}}\ \ \ \ \ dependencies\ =\ [}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00014}00014\ \ \ \ \ \ \ \ \ migrations.swappable\_dependency(settings.AUTH\_USER\_MODEL),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00015}00015\ \ \ \ \ ]}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00017}\doxymbox{\hyperlink{classbooking_1_1migrations_1_10001__initial_1_1_migration_abb5fb6a588d0317ccbbefd77edf224df}{00017}}\ \ \ \ \ operations\ =\ [}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00018}00018\ \ \ \ \ \ \ \ \ migrations.CreateModel(}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00019}00019\ \ \ \ \ \ \ \ \ \ \ \ \ name=\textcolor{stringliteral}{'AvailabilitySlot'},}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00020}00020\ \ \ \ \ \ \ \ \ \ \ \ \ fields=[}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00021}00021\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'id'},\ models.BigAutoField(auto\_created=\textcolor{keyword}{True},\ primary\_key=\textcolor{keyword}{True},\ serialize=\textcolor{keyword}{False},\ verbose\_name=\textcolor{stringliteral}{'ID'})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00022}00022\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'date'},\ models.DateField()),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00023}00023\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'start\_time'},\ models.TimeField()),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00024}00024\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'end\_time'},\ models.TimeField()),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00025}00025\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'max\_capacity'},\ models.PositiveIntegerField(default=3)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00026}00026\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'is\_active'},\ models.BooleanField(default=\textcolor{keyword}{True})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00027}00027\ \ \ \ \ \ \ \ \ \ \ \ \ ],}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00028}00028\ \ \ \ \ \ \ \ \ \ \ \ \ options=\{}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00029}00029\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{'ordering'}:\ [\textcolor{stringliteral}{'date'},\ \textcolor{stringliteral}{'start\_time'}],}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00030}00030\ \ \ \ \ \ \ \ \ \ \ \ \ \},}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00031}00031\ \ \ \ \ \ \ \ \ ),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00032}00032\ \ \ \ \ \ \ \ \ migrations.CreateModel(}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00033}00033\ \ \ \ \ \ \ \ \ \ \ \ \ name=\textcolor{stringliteral}{'MovingService'},}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00034}00034\ \ \ \ \ \ \ \ \ \ \ \ \ fields=[}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00035}00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'id'},\ models.BigAutoField(auto\_created=\textcolor{keyword}{True},\ primary\_key=\textcolor{keyword}{True},\ serialize=\textcolor{keyword}{False},\ verbose\_name=\textcolor{stringliteral}{'ID'})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'name'},\ models.CharField(max\_length=120)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00037}00037\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'description'},\ models.TextField()),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00038}00038\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'base\_price'},\ models.DecimalField(decimal\_places=2,\ max\_digits=10)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'estimated\_duration\_hours'},\ models.PositiveIntegerField(default=2)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00040}00040\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'is\_active'},\ models.BooleanField(default=\textcolor{keyword}{True})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00041}00041\ \ \ \ \ \ \ \ \ \ \ \ \ ],}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00042}00042\ \ \ \ \ \ \ \ \ ),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00043}00043\ \ \ \ \ \ \ \ \ migrations.CreateModel(}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00044}00044\ \ \ \ \ \ \ \ \ \ \ \ \ name=\textcolor{stringliteral}{'Booking'},}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00045}00045\ \ \ \ \ \ \ \ \ \ \ \ \ fields=[}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00046}00046\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'id'},\ models.BigAutoField(auto\_created=\textcolor{keyword}{True},\ primary\_key=\textcolor{keyword}{True},\ serialize=\textcolor{keyword}{False},\ verbose\_name=\textcolor{stringliteral}{'ID'})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00047}00047\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'pickup\_address'},\ models.TextField()),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00048}00048\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'dropoff\_address'},\ models.TextField()),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00049}00049\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'distance\_km'},\ models.DecimalField(decimal\_places=2,\ max\_digits=6)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00050}00050\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'home\_size'},\ models.CharField(max\_length=50)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00051}00051\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'floor\_count'},\ models.PositiveIntegerField(default=0)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00052}00052\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'has\_elevator'},\ models.BooleanField(default=\textcolor{keyword}{False})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00053}00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'estimated\_price'},\ models.DecimalField(decimal\_places=2,\ max\_digits=10)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00054}00054\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'status'},\ models.CharField(choices=[(\textcolor{stringliteral}{'PENDING'},\ \textcolor{stringliteral}{'Pending'}),\ (\textcolor{stringliteral}{'CONFIRMED'},\ \textcolor{stringliteral}{'Confirmed'}),\ (\textcolor{stringliteral}{'PAID'},\ \textcolor{stringliteral}{'Paid'}),\ (\textcolor{stringliteral}{'CANCELLED'},\ \textcolor{stringliteral}{'Cancelled'}),\ (\textcolor{stringliteral}{'COMPLETED'},\ \textcolor{stringliteral}{'Completed'})],\ default=\textcolor{stringliteral}{'PENDING'},\ max\_length=20)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00055}00055\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'notes'},\ models.TextField(blank=\textcolor{keyword}{True})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00056}00056\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'created\_at'},\ models.DateTimeField(default=django.utils.timezone.now)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00057}00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'updated\_at'},\ models.DateTimeField(auto\_now=\textcolor{keyword}{True})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00058}00058\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'customer'},\ models.ForeignKey(on\_delete=django.db.models.deletion.CASCADE,\ related\_name=\textcolor{stringliteral}{'bookings'},\ to=settings.AUTH\_USER\_MODEL)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00059}00059\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'slot'},\ models.ForeignKey(on\_delete=django.db.models.deletion.PROTECT,\ to=\textcolor{stringliteral}{'booking.availabilityslot'})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00060}00060\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'service'},\ models.ForeignKey(on\_delete=django.db.models.deletion.PROTECT,\ to=\textcolor{stringliteral}{'booking.movingservice'})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00061}00061\ \ \ \ \ \ \ \ \ \ \ \ \ ],}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00062}00062\ \ \ \ \ \ \ \ \ ),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00063}00063\ \ \ \ \ \ \ \ \ migrations.CreateModel(}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00064}00064\ \ \ \ \ \ \ \ \ \ \ \ \ name=\textcolor{stringliteral}{'NotificationLog'},}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00065}00065\ \ \ \ \ \ \ \ \ \ \ \ \ fields=[}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00066}00066\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'id'},\ models.BigAutoField(auto\_created=\textcolor{keyword}{True},\ primary\_key=\textcolor{keyword}{True},\ serialize=\textcolor{keyword}{False},\ verbose\_name=\textcolor{stringliteral}{'ID'})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00067}00067\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'channel'},\ models.CharField(choices=[(\textcolor{stringliteral}{'EMAIL'},\ \textcolor{stringliteral}{'Email'}),\ (\textcolor{stringliteral}{'SMS'},\ \textcolor{stringliteral}{'SMS'})],\ max\_length=10)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00068}00068\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'recipient'},\ models.CharField(max\_length=120)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00069}00069\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'message'},\ models.TextField()),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00070}00070\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'is\_sent'},\ models.BooleanField(default=\textcolor{keyword}{True})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00071}00071\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'created\_at'},\ models.DateTimeField(default=django.utils.timezone.now)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00072}00072\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'booking'},\ models.ForeignKey(on\_delete=django.db.models.deletion.CASCADE,\ related\_name=\textcolor{stringliteral}{'notifications'},\ to=\textcolor{stringliteral}{'booking.booking'})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00073}00073\ \ \ \ \ \ \ \ \ \ \ \ \ ],}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00074}00074\ \ \ \ \ \ \ \ \ ),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00075}00075\ \ \ \ \ \ \ \ \ migrations.CreateModel(}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00076}00076\ \ \ \ \ \ \ \ \ \ \ \ \ name=\textcolor{stringliteral}{'Payment'},}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00077}00077\ \ \ \ \ \ \ \ \ \ \ \ \ fields=[}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00078}00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'id'},\ models.BigAutoField(auto\_created=\textcolor{keyword}{True},\ primary\_key=\textcolor{keyword}{True},\ serialize=\textcolor{keyword}{False},\ verbose\_name=\textcolor{stringliteral}{'ID'})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00079}00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'amount'},\ models.DecimalField(decimal\_places=2,\ max\_digits=10)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00080}00080\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'status'},\ models.CharField(choices=[(\textcolor{stringliteral}{'PENDING'},\ \textcolor{stringliteral}{'Pending'}),\ (\textcolor{stringliteral}{'SUCCESS'},\ \textcolor{stringliteral}{'Success'}),\ (\textcolor{stringliteral}{'FAILED'},\ \textcolor{stringliteral}{'Failed'})],\ default=\textcolor{stringliteral}{'PENDING'},\ max\_length=20)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00081}00081\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'transaction\_id'},\ models.CharField(blank=\textcolor{keyword}{True},\ max\_length=100)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00082}00082\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'payment\_method'},\ models.CharField(default=\textcolor{stringliteral}{'TEST\_CARD'},\ max\_length=50)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00083}00083\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'created\_at'},\ models.DateTimeField(default=django.utils.timezone.now)),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00084}00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{stringliteral}{'booking'},\ models.OneToOneField(on\_delete=django.db.models.deletion.CASCADE,\ related\_name=\textcolor{stringliteral}{'payment'},\ to=\textcolor{stringliteral}{'booking.booking'})),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00085}00085\ \ \ \ \ \ \ \ \ \ \ \ \ ],}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00086}00086\ \ \ \ \ \ \ \ \ ),}
+\DoxyCodeLine{\Hypertarget{booking_2migrations_20001__initial_8py_source_l00087}00087\ \ \ \ \ ]}
+
+\end{DoxyCode}

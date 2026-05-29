@@ -1,0 +1,23 @@
+\doxysection{urls.\+py}
+\hypertarget{accounts_2urls_8py_source}{}\label{accounts_2urls_8py_source}\index{accounts/urls.py@{accounts/urls.py}}
+\doxymbox{\hyperlink{accounts_2urls_8py}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00001}\doxymbox{\hyperlink{namespaceaccounts_1_1urls}{00001}}\ \textcolor{keyword}{from}\ django.urls\ \textcolor{keyword}{import}\ path}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00002}00002\ \textcolor{keyword}{from}\ django.contrib.auth\ \textcolor{keyword}{import}\ views\ \textcolor{keyword}{as}\ auth\_views}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00003}00003\ \textcolor{keyword}{from}\ .\ \textcolor{keyword}{import}\ views}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00004}00004\ }
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00005}\doxymbox{\hyperlink{namespaceaccounts_1_1urls_a926cfc2f9e983f80b090c232436af68d}{00005}}\ urlpatterns\ =\ [}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00006}00006\ \ \ \ \ path(\textcolor{stringliteral}{"{}register/"{}},\ views.register,\ name=\textcolor{stringliteral}{"{}register"{}}),}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00007}00007\ \ \ \ \ path(}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00008}00008\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}login/"{}},}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00009}00009\ \ \ \ \ \ \ \ \ auth\_views.LoginView.as\_view(template\_name=\textcolor{stringliteral}{"{}accounts/login.html"{}}),}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00010}00010\ \ \ \ \ \ \ \ \ name=\textcolor{stringliteral}{"{}login"{}}}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00011}00011\ \ \ \ \ ),}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00012}00012\ \ \ \ \ path(}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00013}00013\ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}logout/"{}},}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00014}00014\ \ \ \ \ \ \ \ \ auth\_views.LogoutView.as\_view(next\_page=\textcolor{stringliteral}{"{}/accounts/login/"{}}),}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00015}00015\ \ \ \ \ \ \ \ \ name=\textcolor{stringliteral}{"{}logout"{}}}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00016}00016\ \ \ \ \ ),}
+\DoxyCodeLine{\Hypertarget{accounts_2urls_8py_source_l00017}00017\ ]}
+
+\end{DoxyCode}

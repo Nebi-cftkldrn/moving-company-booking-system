@@ -1,0 +1,163 @@
+\doxysection{booking.\+models.\+Notification\+Log Class Reference}
+\hypertarget{classbooking_1_1models_1_1_notification_log}{}\label{classbooking_1_1models_1_1_notification_log}\index{booking.models.NotificationLog@{booking.models.NotificationLog}}
+
+
+Inheritance diagram for booking.\+models.\+Notification\+Log:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=225pt]{classbooking_1_1models_1_1_notification_log__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for booking.\+models.\+Notification\+Log:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=225pt]{classbooking_1_1models_1_1_notification_log__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_1_1_channel}{Channel}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_af5ab7fd741070ecbada64660cf2ed9f7}{\+\_\+\+\_\+str\+\_\+\+\_\+}} (self)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a3a654a641922fac5f5be089168e7d80e}{booking}}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a4bdeb9a5dcccffb985c816ee124f0bac}{on\+\_\+delete}}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a6e0148ce4fb036ce3bfbd2fc47711b3d}{related\+\_\+name}}
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a71c23b95f5ddd53081620e1e1f83f1ba}{channel}} = models.\+Char\+Field(max\+\_\+length=10, choices=Channel.\+choices)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a0c229f58b0fd53f631d310c69df0e194}{recipient}} = models.\+Char\+Field(max\+\_\+length=120)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a7e504ced532dcef214e0e6589f75c955}{message}} = models.\+Text\+Field()
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a5d0b199fcb5a87a78fd70510a7429e36}{is\+\_\+sent}} = models.\+Boolean\+Field(default=True)
+\item 
+\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a0274057a7ad8d325e17693edec455e03}{created\+\_\+at}} = models.\+Date\+Time\+Field(default=timezone.\+now)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00106}{106}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+
+
+\label{classbooking_1_1models_1_1_notification_log_doc-func-members}
+\Hypertarget{classbooking_1_1models_1_1_notification_log_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classbooking_1_1models_1_1_notification_log_af5ab7fd741070ecbada64660cf2ed9f7}\index{booking.models.NotificationLog@{booking.models.NotificationLog}!\_\_str\_\_@{\_\_str\_\_}}
+\index{\_\_str\_\_@{\_\_str\_\_}!booking.models.NotificationLog@{booking.models.NotificationLog}}
+\doxysubsubsection{\texorpdfstring{\_\_str\_\_()}{\_\_str\_\_()}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_notification_log_af5ab7fd741070ecbada64660cf2ed9f7} 
+booking.\+models.\+Notification\+Log.\+\_\+\+\_\+str\+\_\+\+\_\+ (\begin{DoxyParamCaption}\item[{}]{self}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00124}{124}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+
+
+\label{classbooking_1_1models_1_1_notification_log_doc-variable-members}
+\Hypertarget{classbooking_1_1models_1_1_notification_log_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classbooking_1_1models_1_1_notification_log_a3a654a641922fac5f5be089168e7d80e}\index{booking.models.NotificationLog@{booking.models.NotificationLog}!booking@{booking}}
+\index{booking@{booking}!booking.models.NotificationLog@{booking.models.NotificationLog}}
+\doxysubsubsection{\texorpdfstring{booking}{booking}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_notification_log_a3a654a641922fac5f5be089168e7d80e} 
+booking.\+models.\+Notification\+Log.\+booking\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00111}{111}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_notification_log_a71c23b95f5ddd53081620e1e1f83f1ba}\index{booking.models.NotificationLog@{booking.models.NotificationLog}!channel@{channel}}
+\index{channel@{channel}!booking.models.NotificationLog@{booking.models.NotificationLog}}
+\doxysubsubsection{\texorpdfstring{channel}{channel}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_notification_log_a71c23b95f5ddd53081620e1e1f83f1ba} 
+booking.\+models.\+Notification\+Log.\+channel = models.\+Char\+Field(max\+\_\+length=10, choices=Channel.\+choices)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00117}{117}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_notification_log_a0274057a7ad8d325e17693edec455e03}\index{booking.models.NotificationLog@{booking.models.NotificationLog}!created\_at@{created\_at}}
+\index{created\_at@{created\_at}!booking.models.NotificationLog@{booking.models.NotificationLog}}
+\doxysubsubsection{\texorpdfstring{created\_at}{created\_at}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_notification_log_a0274057a7ad8d325e17693edec455e03} 
+booking.\+models.\+Notification\+Log.\+created\+\_\+at = models.\+Date\+Time\+Field(default=timezone.\+now)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00122}{122}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_notification_log_a5d0b199fcb5a87a78fd70510a7429e36}\index{booking.models.NotificationLog@{booking.models.NotificationLog}!is\_sent@{is\_sent}}
+\index{is\_sent@{is\_sent}!booking.models.NotificationLog@{booking.models.NotificationLog}}
+\doxysubsubsection{\texorpdfstring{is\_sent}{is\_sent}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_notification_log_a5d0b199fcb5a87a78fd70510a7429e36} 
+booking.\+models.\+Notification\+Log.\+is\+\_\+sent = models.\+Boolean\+Field(default=True)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00120}{120}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_notification_log_a7e504ced532dcef214e0e6589f75c955}\index{booking.models.NotificationLog@{booking.models.NotificationLog}!message@{message}}
+\index{message@{message}!booking.models.NotificationLog@{booking.models.NotificationLog}}
+\doxysubsubsection{\texorpdfstring{message}{message}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_notification_log_a7e504ced532dcef214e0e6589f75c955} 
+booking.\+models.\+Notification\+Log.\+message = models.\+Text\+Field()\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00119}{119}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_notification_log_a4bdeb9a5dcccffb985c816ee124f0bac}\index{booking.models.NotificationLog@{booking.models.NotificationLog}!on\_delete@{on\_delete}}
+\index{on\_delete@{on\_delete}!booking.models.NotificationLog@{booking.models.NotificationLog}}
+\doxysubsubsection{\texorpdfstring{on\_delete}{on\_delete}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_notification_log_a4bdeb9a5dcccffb985c816ee124f0bac} 
+booking.\+models.\+Notification\+Log.\+on\+\_\+delete\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00113}{113}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_notification_log_a0c229f58b0fd53f631d310c69df0e194}\index{booking.models.NotificationLog@{booking.models.NotificationLog}!recipient@{recipient}}
+\index{recipient@{recipient}!booking.models.NotificationLog@{booking.models.NotificationLog}}
+\doxysubsubsection{\texorpdfstring{recipient}{recipient}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_notification_log_a0c229f58b0fd53f631d310c69df0e194} 
+booking.\+models.\+Notification\+Log.\+recipient = models.\+Char\+Field(max\+\_\+length=120)\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00118}{118}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+\Hypertarget{classbooking_1_1models_1_1_notification_log_a6e0148ce4fb036ce3bfbd2fc47711b3d}\index{booking.models.NotificationLog@{booking.models.NotificationLog}!related\_name@{related\_name}}
+\index{related\_name@{related\_name}!booking.models.NotificationLog@{booking.models.NotificationLog}}
+\doxysubsubsection{\texorpdfstring{related\_name}{related\_name}}
+{\footnotesize\ttfamily \label{classbooking_1_1models_1_1_notification_log_a6e0148ce4fb036ce3bfbd2fc47711b3d} 
+booking.\+models.\+Notification\+Log.\+related\+\_\+name\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{booking_2models_8py_source_l00114}{114}} of file \doxymbox{\hyperlink{booking_2models_8py_source}{models.\+py}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+booking/\+\doxymbox{\hyperlink{booking_2models_8py}{models.\+py}}\end{DoxyCompactItemize}

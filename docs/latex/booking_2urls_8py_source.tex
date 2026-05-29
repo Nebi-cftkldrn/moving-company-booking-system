@@ -1,0 +1,16 @@
+\doxysection{urls.\+py}
+\hypertarget{booking_2urls_8py_source}{}\label{booking_2urls_8py_source}\index{booking/urls.py@{booking/urls.py}}
+\doxymbox{\hyperlink{booking_2urls_8py}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{booking_2urls_8py_source_l00001}\doxymbox{\hyperlink{namespacebooking_1_1urls}{00001}}\ \textcolor{keyword}{from}\ django.urls\ \textcolor{keyword}{import}\ path}
+\DoxyCodeLine{\Hypertarget{booking_2urls_8py_source_l00002}00002\ \textcolor{keyword}{from}\ .\ \textcolor{keyword}{import}\ views}
+\DoxyCodeLine{\Hypertarget{booking_2urls_8py_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{booking_2urls_8py_source_l00004}\doxymbox{\hyperlink{namespacebooking_1_1urls_ae0733c0dae97448459abfde4afb23315}{00004}}\ urlpatterns\ =\ [}
+\DoxyCodeLine{\Hypertarget{booking_2urls_8py_source_l00005}00005\ \ \ \ \ path(\textcolor{stringliteral}{"{}create/"{}},\ views.create\_booking,\ name=\textcolor{stringliteral}{"{}create\_booking"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2urls_8py_source_l00006}00006\ \ \ \ \ path(\textcolor{stringliteral}{"{}dashboard/"{}},\ views.customer\_dashboard,\ name=\textcolor{stringliteral}{"{}customer\_dashboard"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2urls_8py_source_l00007}00007\ \ \ \ \ path(\textcolor{stringliteral}{"{}cancel/<int:booking\_id>/"{}},\ views.cancel\_booking,\ name=\textcolor{stringliteral}{"{}cancel\_booking"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2urls_8py_source_l00008}00008\ \ \ \ \ path(\textcolor{stringliteral}{"{}export/csv/"{}},\ views.export\_bookings\_csv,\ name=\textcolor{stringliteral}{"{}export\_bookings\_csv"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2urls_8py_source_l00009}00009\ \ \ \ \ path(\textcolor{stringliteral}{"{}<int:booking\_id>/"{}},\ views.booking\_detail,\ name=\textcolor{stringliteral}{"{}booking\_detail"{}}),}
+\DoxyCodeLine{\Hypertarget{booking_2urls_8py_source_l00010}00010\ ]}
+
+\end{DoxyCode}

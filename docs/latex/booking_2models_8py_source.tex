@@ -1,0 +1,131 @@
+\doxysection{models.\+py}
+\hypertarget{booking_2models_8py_source}{}\label{booking_2models_8py_source}\index{booking/models.py@{booking/models.py}}
+\doxymbox{\hyperlink{booking_2models_8py}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00001}\doxymbox{\hyperlink{namespacebooking_1_1models}{00001}}\ \textcolor{keyword}{from}\ django.db\ \textcolor{keyword}{import}\ models}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00003}00003\ \textcolor{comment}{\#\ Create\ your\ models\ here.}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00004}00004\ \textcolor{keyword}{from}\ django.conf\ \textcolor{keyword}{import}\ settings}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00005}00005\ \textcolor{keyword}{from}\ django.db\ \textcolor{keyword}{import}\ models}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00006}00006\ \textcolor{keyword}{from}\ django.utils\ \textcolor{keyword}{import}\ timezone}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00008}00008\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00009}\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service}{00009}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service}{MovingService}}(models.Model):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00010}\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service_abc2b52249e2d063047398a588dfce5eb}{00010}}\ \ \ \ \ name\ =\ models.CharField(max\_length=120)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00011}\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service_aef3876a72a92e87e4ea3d07f4b0aeef4}{00011}}\ \ \ \ \ description\ =\ models.TextField()}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00012}\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service_a1cf8510d193ed7a4a649c5fe406eb356}{00012}}\ \ \ \ \ base\_price\ =\ models.DecimalField(max\_digits=10,\ decimal\_places=2)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00013}\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service_af0a9d0a9085593e4c752aedbccc0689b}{00013}}\ \ \ \ \ estimated\_duration\_hours\ =\ models.PositiveIntegerField(default=2)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00014}\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service_a4ca41f342311659acb240f6d59654648}{00014}}\ \ \ \ \ is\_active\ =\ models.BooleanField(default=\textcolor{keyword}{True})}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00015}00015\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00016}\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service_acfd63ac9b7a01f7dcbd7023e49f9f422}{00016}}\ \ \ \ \ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service_acfd63ac9b7a01f7dcbd7023e49f9f422}{\_\_str\_\_}}(self):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00017}00017\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ self.\doxymbox{\hyperlink{classbooking_1_1models_1_1_moving_service_abc2b52249e2d063047398a588dfce5eb}{name}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00019}00019\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00020}\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot}{00020}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot}{AvailabilitySlot}}(models.Model):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00021}\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot_a611157317e97b9f6a54df421ca9079bf}{00021}}\ \ \ \ \ date\ =\ models.DateField()}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00022}\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot_ab93f941824488f7f5cdfd18932dfeb88}{00022}}\ \ \ \ \ start\_time\ =\ models.TimeField()}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00023}\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot_a909ffa21bdf17e19b6f5b872121d2cd2}{00023}}\ \ \ \ \ end\_time\ =\ models.TimeField()}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00024}\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot_a14ca93a4bd7d40ca814cc3b77448ac68}{00024}}\ \ \ \ \ max\_capacity\ =\ models.PositiveIntegerField(default=3)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00025}\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot_a7317757f1b35085029263458a9f7c62b}{00025}}\ \ \ \ \ is\_active\ =\ models.BooleanField(default=\textcolor{keyword}{True})}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00026}00026\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00027}\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot_1_1_meta}{00027}}\ \ \ \ \ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot_1_1_meta}{Meta}}:}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00028}\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot_1_1_meta_abddb33a2ef6e2a6ba7cf886d4958db5d}{00028}}\ \ \ \ \ \ \ \ \ ordering\ =\ [\textcolor{stringliteral}{"{}date"{}},\ \textcolor{stringliteral}{"{}start\_time"{}}]}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00029}00029\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00030}\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot_a91991532d0db577e508829dc54fc0b30}{00030}}\ \ \ \ \ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_availability_slot_a91991532d0db577e508829dc54fc0b30}{\_\_str\_\_}}(self):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00031}00031\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ f\textcolor{stringliteral}{"{}\{self.date\}\ \{self.start\_time\}-\/\{self.end\_time\}"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00032}00032\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00033}00033\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00034}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking}{00034}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking}{Booking}}(models.Model):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00035}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_1_1_status}{00035}}\ \ \ \ \ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_1_1_status}{Status}}(models.TextChoices):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00036}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_1_1_status_a6566f558ecf41f6fdfe5717c7616c58d}{00036}}\ \ \ \ \ \ \ \ \ PENDING\ =\ \textcolor{stringliteral}{"{}PENDING"{}},\ \textcolor{stringliteral}{"{}Pending"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00037}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_1_1_status_aa1768d79a036003e8c4623be0abff272}{00037}}\ \ \ \ \ \ \ \ \ CONFIRMED\ =\ \textcolor{stringliteral}{"{}CONFIRMED"{}},\ \textcolor{stringliteral}{"{}Confirmed"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00038}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_1_1_status_ae72978d83867bb965d18d1108fec0e23}{00038}}\ \ \ \ \ \ \ \ \ PAID\ =\ \textcolor{stringliteral}{"{}PAID"{}},\ \textcolor{stringliteral}{"{}Paid"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00039}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_1_1_status_a0eb66b57168a22a28667787ad654dc58}{00039}}\ \ \ \ \ \ \ \ \ CANCELLED\ =\ \textcolor{stringliteral}{"{}CANCELLED"{}},\ \textcolor{stringliteral}{"{}Cancelled"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00040}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_1_1_status_a0d76b4ad3282d59a2bca6f9a1573881d}{00040}}\ \ \ \ \ \ \ \ \ COMPLETED\ =\ \textcolor{stringliteral}{"{}COMPLETED"{}},\ \textcolor{stringliteral}{"{}Completed"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00041}00041\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00042}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_aec01af8a3e5d4e8291e3bdff2c13aef0}{00042}}\ \ \ \ \ customer\ =\ models.ForeignKey(}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00043}00043\ \ \ \ \ \ \ \ \ settings.AUTH\_USER\_MODEL,}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00044}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_aa01a291068b258bb957e22cebfbca43c}{00044}}\ \ \ \ \ \ \ \ \ on\_delete=models.CASCADE,}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00045}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_aaf554ed7f18e791f92a6eac2a2624986}{00045}}\ \ \ \ \ \ \ \ \ related\_name=\textcolor{stringliteral}{"{}bookings"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00046}00046\ \ \ \ \ )}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00047}00047\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00048}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a5ad9b17ca78880954b4901c8f1b5f3d1}{00048}}\ \ \ \ \ service\ =\ models.ForeignKey(MovingService,\ on\_delete=models.PROTECT)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00049}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a9c03890a4009cc9b617a1422d2df71b0}{00049}}\ \ \ \ \ slot\ =\ models.ForeignKey(AvailabilitySlot,\ on\_delete=models.PROTECT)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00051}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a9460dc4e1ed1b11b7f38b3503f7dda4b}{00051}}\ \ \ \ \ pickup\_address\ =\ models.TextField()}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00052}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a869779e864d72434cd8bb21b0e6ba554}{00052}}\ \ \ \ \ dropoff\_address\ =\ models.TextField()}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00053}00053\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00054}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a033d81f4ac405990d5014254c1af450d}{00054}}\ \ \ \ \ distance\_km\ =\ models.DecimalField(max\_digits=6,\ decimal\_places=2)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00055}00055\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00056}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a5c491252d8a246dc785bfdd49a84fcb9}{00056}}\ \ \ \ \ home\_size\ =\ models.CharField(max\_length=50)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00057}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_ae62c6363d4f4bad3a5dd517d6db8be74}{00057}}\ \ \ \ \ floor\_count\ =\ models.PositiveIntegerField(default=0)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00058}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a8bbb879df136a968d15513515bd054f8}{00058}}\ \ \ \ \ has\_elevator\ =\ models.BooleanField(default=\textcolor{keyword}{False})}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00059}00059\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00060}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a8c655cf8457719c925a139bb1203ca55}{00060}}\ \ \ \ \ estimated\_price\ =\ models.DecimalField(max\_digits=10,\ decimal\_places=2)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00062}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a7f51132759517c33c6ac57c630eb9230}{00062}}\ \ \ \ \ status\ =\ models.CharField(}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00063}00063\ \ \ \ \ \ \ \ \ max\_length=20,}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00064}00064\ \ \ \ \ \ \ \ \ choices=Status.choices,}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00065}00065\ \ \ \ \ \ \ \ \ default=Status.PENDING}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00066}00066\ \ \ \ \ )}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00067}00067\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00068}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a2dd2f6215a6e5a6e0bb2eba8b4067c9b}{00068}}\ \ \ \ \ notes\ =\ models.TextField(blank=\textcolor{keyword}{True})}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00069}00069\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00070}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_af70fa7eeab564b8d355abd06eb4fce30}{00070}}\ \ \ \ \ created\_at\ =\ models.DateTimeField(default=timezone.now)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00071}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_a8f847055c7a1a2c88057f81d4c37da96}{00071}}\ \ \ \ \ updated\_at\ =\ models.DateTimeField(auto\_now=\textcolor{keyword}{True})}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00072}00072\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00073}\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_ace0c69f0e7f476651c9b8f7181caa5db}{00073}}\ \ \ \ \ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_booking_ace0c69f0e7f476651c9b8f7181caa5db}{\_\_str\_\_}}(self):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00074}00074\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ f\textcolor{stringliteral}{"{}Booking\ \#\{self.id\}\ -\/\ \{self.customer.username\}"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00075}00075\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00076}00076\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00077}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment}{00077}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment}{Payment}}(models.Model):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00078}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_1_1_status}{00078}}\ \ \ \ \ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_1_1_status}{Status}}(models.TextChoices):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00079}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_1_1_status_af9c5b24156a9fd463b2d7e390d57b427}{00079}}\ \ \ \ \ \ \ \ \ PENDING\ =\ \textcolor{stringliteral}{"{}PENDING"{}},\ \textcolor{stringliteral}{"{}Pending"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00080}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_1_1_status_a82b957a4e7218a5f4f9e61e52cb79eca}{00080}}\ \ \ \ \ \ \ \ \ SUCCESS\ =\ \textcolor{stringliteral}{"{}SUCCESS"{}},\ \textcolor{stringliteral}{"{}Success"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00081}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_1_1_status_a08cce793dce4e22f5dd311603cc50ed3}{00081}}\ \ \ \ \ \ \ \ \ FAILED\ =\ \textcolor{stringliteral}{"{}FAILED"{}},\ \textcolor{stringliteral}{"{}Failed"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00082}00082\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00083}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_a300b4f830685abede58f70eb20f6c85f}{00083}}\ \ \ \ \ booking\ =\ models.OneToOneField(}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00084}00084\ \ \ \ \ \ \ \ \ Booking,}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00085}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_a4e0cc472ed63488b767e256082531ad3}{00085}}\ \ \ \ \ \ \ \ \ on\_delete=models.CASCADE,}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00086}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_a0414daa9e47f46fdbecc50d0136b30c3}{00086}}\ \ \ \ \ \ \ \ \ related\_name=\textcolor{stringliteral}{"{}payment"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00087}00087\ \ \ \ \ )}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00088}00088\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00089}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_a0c01fb6769a2380583345aef75fad89c}{00089}}\ \ \ \ \ amount\ =\ models.DecimalField(max\_digits=10,\ decimal\_places=2)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00090}00090\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00091}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_ad8655b8b0e53f42658129d274c19ce3c}{00091}}\ \ \ \ \ status\ =\ models.CharField(}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00092}00092\ \ \ \ \ \ \ \ \ max\_length=20,}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00093}00093\ \ \ \ \ \ \ \ \ choices=Status.choices,}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00094}00094\ \ \ \ \ \ \ \ \ default=Status.PENDING}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00095}00095\ \ \ \ \ )}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00096}00096\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00097}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_a2e14d456c9373471250621a96955e7ad}{00097}}\ \ \ \ \ transaction\_id\ =\ models.CharField(max\_length=100,\ blank=\textcolor{keyword}{True})}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00098}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_abb0f595890ee4a57896e44aaf98a93ac}{00098}}\ \ \ \ \ payment\_method\ =\ models.CharField(max\_length=50,\ default=\textcolor{stringliteral}{"{}TEST\_CARD"{}})}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00099}00099\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00100}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_ace9aae462148af4610136d5347b90e2f}{00100}}\ \ \ \ \ created\_at\ =\ models.DateTimeField(default=timezone.now)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00101}00101\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00102}\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_ae5eb2b7eae0742cc1f16732c31e1218a}{00102}}\ \ \ \ \ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_payment_ae5eb2b7eae0742cc1f16732c31e1218a}{\_\_str\_\_}}(self):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00103}00103\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ f\textcolor{stringliteral}{"{}Payment\ for\ Booking\ \#\{self.booking.id\}"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00104}00104\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00105}00105\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00106}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log}{00106}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log}{NotificationLog}}(models.Model):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00107}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_1_1_channel}{00107}}\ \ \ \ \ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_1_1_channel}{Channel}}(models.TextChoices):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00108}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_1_1_channel_a8d6d8a0d8700987bab77099e12edcfd3}{00108}}\ \ \ \ \ \ \ \ \ EMAIL\ =\ \textcolor{stringliteral}{"{}EMAIL"{}},\ \textcolor{stringliteral}{"{}Email"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00109}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_1_1_channel_a249d39183a80f885d6d1110e96792c7d}{00109}}\ \ \ \ \ \ \ \ \ SMS\ =\ \textcolor{stringliteral}{"{}SMS"{}},\ \textcolor{stringliteral}{"{}SMS"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00110}00110\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00111}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a3a654a641922fac5f5be089168e7d80e}{00111}}\ \ \ \ \ booking\ =\ models.ForeignKey(}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00112}00112\ \ \ \ \ \ \ \ \ Booking,}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00113}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a4bdeb9a5dcccffb985c816ee124f0bac}{00113}}\ \ \ \ \ \ \ \ \ on\_delete=models.CASCADE,}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00114}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a6e0148ce4fb036ce3bfbd2fc47711b3d}{00114}}\ \ \ \ \ \ \ \ \ related\_name=\textcolor{stringliteral}{"{}notifications"{}}}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00115}00115\ \ \ \ \ )}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00116}00116\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00117}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a71c23b95f5ddd53081620e1e1f83f1ba}{00117}}\ \ \ \ \ channel\ =\ models.CharField(max\_length=10,\ choices=Channel.choices)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00118}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a0c229f58b0fd53f631d310c69df0e194}{00118}}\ \ \ \ \ recipient\ =\ models.CharField(max\_length=120)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00119}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a7e504ced532dcef214e0e6589f75c955}{00119}}\ \ \ \ \ message\ =\ models.TextField()}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00120}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a5d0b199fcb5a87a78fd70510a7429e36}{00120}}\ \ \ \ \ is\_sent\ =\ models.BooleanField(default=\textcolor{keyword}{True})}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00121}00121\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00122}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_a0274057a7ad8d325e17693edec455e03}{00122}}\ \ \ \ \ created\_at\ =\ models.DateTimeField(default=timezone.now)}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00123}00123\ }
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00124}\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_af5ab7fd741070ecbada64660cf2ed9f7}{00124}}\ \ \ \ \ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{classbooking_1_1models_1_1_notification_log_af5ab7fd741070ecbada64660cf2ed9f7}{\_\_str\_\_}}(self):}
+\DoxyCodeLine{\Hypertarget{booking_2models_8py_source_l00125}00125\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ f\textcolor{stringliteral}{"{}\{self.channel\}\ notification\ for\ Booking\ \#\{self.booking.id\}"{}}}
+
+\end{DoxyCode}

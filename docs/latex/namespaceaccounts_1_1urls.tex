@@ -1,0 +1,39 @@
+\doxysection{accounts.\+urls Namespace Reference}
+\hypertarget{namespaceaccounts_1_1urls}{}\label{namespaceaccounts_1_1urls}\index{accounts.urls@{accounts.urls}}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+list \doxymbox{\hyperlink{namespaceaccounts_1_1urls_a926cfc2f9e983f80b090c232436af68d}{urlpatterns}}
+\end{DoxyCompactItemize}
+
+
+\label{namespaceaccounts_1_1urls_doc-var-members}
+\Hypertarget{namespaceaccounts_1_1urls_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{namespaceaccounts_1_1urls_a926cfc2f9e983f80b090c232436af68d}\index{accounts.urls@{accounts.urls}!urlpatterns@{urlpatterns}}
+\index{urlpatterns@{urlpatterns}!accounts.urls@{accounts.urls}}
+\doxysubsubsection{\texorpdfstring{urlpatterns}{urlpatterns}}
+{\footnotesize\ttfamily \label{namespaceaccounts_1_1urls_a926cfc2f9e983f80b090c232436af68d} 
+list accounts.\+urls.\+urlpatterns}
+
+{\bfseries Initial value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \ [}
+\DoxyCodeLine{\ \ \ \ path(\textcolor{stringliteral}{"{}register/"{}},\ views.register,\ name=\textcolor{stringliteral}{"{}register"{}}),}
+\DoxyCodeLine{\ \ \ \ path(}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}login/"{}},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ auth\_views.LoginView.as\_view(template\_name=\textcolor{stringliteral}{"{}accounts/login.html"{}}),}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ name=\textcolor{stringliteral}{"{}login"{}}}
+\DoxyCodeLine{\ \ \ \ ),}
+\DoxyCodeLine{\ \ \ \ path(}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}logout/"{}},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ auth\_views.LogoutView.as\_view(next\_page=\textcolor{stringliteral}{"{}/accounts/login/"{}}),}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ name=\textcolor{stringliteral}{"{}logout"{}}}
+\DoxyCodeLine{\ \ \ \ ),}
+\DoxyCodeLine{]}
+
+\end{DoxyCode}
+
+
+Definition at line \doxymbox{\hyperlink{accounts_2urls_8py_source_l00005}{5}} of file \doxymbox{\hyperlink{accounts_2urls_8py_source}{urls.\+py}}.
+

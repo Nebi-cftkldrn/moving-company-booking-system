@@ -1,0 +1,13 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,107,88,133"/>
+<area shape="rect" id="Node000001" href="$classaccounts_1_1apps_1_1_accounts_config.html" title=" " alt="" coords="136,5,339,32"/>
+<area shape="poly" id="edge3_Node000000_Node000001" title=" " alt="" coords="68,94,98,66,134,42,166,31,162,34,137,46,101,71,72,98"/>
+<area shape="rect" id="Node000002" href="$classbooking_1_1apps_1_1_booking_config.html" title=" " alt="" coords="144,56,331,83"/>
+<area shape="poly" id="edge4_Node000000_Node000002" title=" " alt="" coords="101,102,135,92,182,82,178,85,136,97,104,106"/>
+<area shape="rect" id="Node000003" href="$classcore_1_1apps_1_1_core_config.html" title=" " alt="" coords="163,107,312,133"/>
+<area shape="poly" id="edge5_Node000000_Node000003" title=" " alt="" coords="102,117,165,118,161,122,104,123"/>
+<area shape="rect" id="Node000004" href="$classdashboard_1_1apps_1_1_dashboard_config.html" title=" " alt="" coords="147,157,328,200"/>
+<area shape="poly" id="edge6_Node000000_Node000004" title=" " alt="" coords="103,134,168,155,163,158,103,140"/>
+<area shape="rect" id="Node000005" href="$classpublic__site_1_1apps_1_1_public_site_config.html" title=" " alt="" coords="148,224,326,267"/>
+<area shape="poly" id="edge7_Node000000_Node000005" title=" " alt="" coords="67,143,99,178,137,210,160,223,155,224,134,214,95,182,66,148"/>
+</map>
